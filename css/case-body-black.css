@@ -1,0 +1,190 @@
+/* Case study detail pages: body boxes in clean black (shared by all six case studies).
+   Everything is scoped to .cs-main-col, so the hero, the metrics banner
+   and the sidebar keep their original look from style.css / case-study.css. */
+
+.cs-main-col {
+  min-width: 0;                   /* lets the table scroll inside its box on phones instead of widening the page */
+  --bx-bg: #0f1115;               /* same black as the metrics banner */
+  --bx-inner: #161a21;            /* cards nested inside a black box */
+  --bx-line: rgba(255, 255, 255, 0.09);
+  --bx-text: #e5e7eb;
+  --bx-lead: #cbd5e1;
+  --bx-muted: #9aa4b2;
+  --bx-accent: var(--accent-mint);
+}
+
+/* Main boxes: one treatment for all of them */
+.cs-main-col .box-outcome,
+.cs-main-col .box-challenge,
+.cs-main-col .box-strategy,
+.cs-main-col .matrix-container {
+  background: var(--bx-bg);
+  border: 1px solid var(--bx-line);
+  border-radius: var(--radius-lg);
+  box-shadow: none;
+  padding: 2.25rem;
+  margin-bottom: 2rem;
+}
+
+.cs-main-col .box-outcome h3,
+.cs-main-col .box-challenge h3,
+.cs-main-col .box-strategy h3,
+.cs-main-col .matrix-header h3 {
+  color: #ffffff;
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+}
+
+.cs-main-col .box-outcome h3 svg,
+.cs-main-col .box-challenge h3 svg,
+.cs-main-col .box-strategy h3 svg {
+  flex-shrink: 0;
+  color: var(--bx-accent);
+}
+
+.cs-main-col .box-summary-lead { color: var(--bx-lead); }
+
+/* Bullet lists */
+.cs-main-col .highlights-list li { color: var(--bx-text); }
+.cs-main-col .highlights-list li strong { color: #ffffff; }
+.cs-main-col .highlights-list svg { stroke: var(--bx-accent); }
+/* The challenge list marks problems, so its icons stay a soft red instead of the accent */
+.cs-main-col .box-challenge .highlights-list svg { stroke: #f87171; }
+
+/* Strategy phases */
+.cs-main-col .phase-item {
+  background: var(--bx-inner);
+  border: 1px solid var(--bx-line);
+  border-radius: var(--radius-md);
+}
+.cs-main-col .phase-badge {
+  flex-shrink: 0;
+  white-space: nowrap;
+  background: rgba(0, 223, 162, 0.12);
+  color: var(--bx-accent);
+}
+.cs-main-col .phase-item-title { color: #ffffff; }
+.cs-main-col .phase-intro {
+  font-size: 0.95rem;
+  color: var(--bx-lead);
+}
+.cs-main-col .phase-deliverables li { color: var(--bx-lead); }
+.cs-main-col .phase-deliverables li::before { color: var(--bx-accent); }
+
+/* Before vs after table */
+.cs-main-col .matrix-note {
+  font-size: 0.92rem;
+  color: var(--bx-muted);
+}
+.cs-main-col .matrix-scroll { overflow-x: auto; }
+.cs-main-col .matrix-table { min-width: 640px; }
+.cs-main-col .matrix-table th {
+  color: var(--bx-muted);
+  font-size: 0.82rem;
+  text-transform: none;
+  letter-spacing: 0;
+  white-space: nowrap;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+}
+.cs-main-col .matrix-table td {
+  color: var(--bx-text);
+  border-bottom: 1px solid var(--bx-line);
+}
+.cs-main-col .matrix-table td strong { color: #ffffff; }
+.cs-main-col .matrix-table td small { color: var(--bx-muted); }
+.cs-main-col .matrix-table td.metric-before { color: var(--bx-muted); font-weight: 500; }
+.cs-main-col .matrix-table td.metric-after { color: #ffffff; font-weight: 700; }
+.cs-main-col .metric-delta {
+  white-space: nowrap;
+  background: rgba(0, 223, 162, 0.12);
+  color: var(--bx-accent);
+  border: 1px solid rgba(0, 223, 162, 0.25);
+}
+
+/* Proof screenshots (heading sits on the light page, cards are black) */
+.cs-main-col .proof-section { margin-bottom: 3rem; }
+.cs-main-col .proof-note {
+  color: var(--ink-secondary);
+  margin-bottom: 1.5rem;
+}
+.cs-main-col .proof-card {
+  background: var(--bx-bg);
+  border: 1px solid var(--bx-line);
+  box-shadow: none;
+}
+.cs-main-col .proof-card:hover {
+  transform: none;
+  box-shadow: none;
+  border-color: rgba(0, 223, 162, 0.45);
+}
+/* Show the whole capture instead of cropping it; the full-size view opens on click */
+.cs-main-col .proof-img-wrap {
+  height: auto;
+  aspect-ratio: 16 / 10;
+  background: #0b0d11;
+}
+.cs-main-col .proof-img { object-fit: contain; }
+.cs-main-col .proof-card:hover .proof-img { transform: none; }
+/* An odd last card spans the full row instead of sitting alone on the left */
+@media (min-width: 769px) {
+  .cs-main-col .proof-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .cs-main-col .proof-card:last-child:nth-child(odd) .proof-img-wrap { aspect-ratio: 21 / 9; }
+}
+.cs-main-col .proof-figure { color: var(--bx-accent); font-size: 1.2rem; }
+.cs-main-col .proof-caption { color: var(--bx-muted); }
+
+/* Image + text banner (Dolls Cleaning, Michigan Outdoor Sports) */
+.cs-main-col .operational-banner {
+  background: var(--bx-bg);
+  border: 1px solid var(--bx-line);
+  border-radius: var(--radius-lg);
+  margin-bottom: 2rem;
+}
+.cs-main-col .operational-badge {
+  color: var(--bx-accent);
+  font-size: 0.82rem;
+  text-transform: none;
+  letter-spacing: 0;
+}
+.cs-main-col .operational-text h4 { color: #ffffff; }
+.cs-main-col .operational-text p { color: var(--bx-lead); }
+
+/* Pull quote */
+.cs-main-col .pull-quote-box {
+  background: var(--bx-bg);
+  border: 1px solid var(--bx-line);
+  border-left: 3px solid var(--bx-accent);
+  border-radius: var(--radius-lg);
+  padding: 2.25rem;
+  margin-bottom: 3rem;
+}
+.cs-main-col .pull-quote-text { color: #ffffff; }
+.cs-main-col .pull-quote-author { color: var(--bx-accent); }
+.cs-main-col .pull-quote-role { color: var(--bx-muted); }
+
+/* Takeaways (heading sits on the light page, cards are black) */
+.cs-main-col .takeaways-section { margin-bottom: 1rem; }
+.cs-main-col .takeaway-card {
+  background: var(--bx-bg);
+  border: 1px solid var(--bx-line);
+  box-shadow: none;
+}
+.cs-main-col .takeaway-num { color: var(--bx-accent); }
+.cs-main-col .takeaway-card h4 { color: #ffffff; }
+.cs-main-col .takeaway-card p { color: var(--bx-lead); }
+
+@media (max-width: 640px) {
+  .cs-main-col .box-outcome,
+  .cs-main-col .box-challenge,
+  .cs-main-col .box-strategy,
+  .cs-main-col .matrix-container,
+  .cs-main-col .pull-quote-box { padding: 1.5rem; }
+  .cs-main-col .phase-item { padding: 1.25rem; }
+}
+
+/* Four-metric banner (Michigan Outdoor Sports): 4 columns on desktop, stacked on phones.
+   Replaces an inline style that overrode the stacking rule and made the page scroll sideways. */
+.cs-metrics-banner-grid.cs-metrics-banner-grid-4 { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 768px) {
+  .cs-metrics-banner-grid.cs-metrics-banner-grid-4 { grid-template-columns: 1fr; }
+}

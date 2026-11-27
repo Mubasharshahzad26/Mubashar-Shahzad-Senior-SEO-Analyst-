@@ -27,8 +27,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Space+Grotesk:wght@700;800&family=Inter:wght@500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../css/style.css?v=8">
-  <link rel="stylesheet" href="../../css/case-study.css?v=8">
+  <link rel="stylesheet" href="../../css/style.css?v=9">
+  <link rel="stylesheet" href="../../css/case-study.css?v=9">
+  <link rel="stylesheet" href="../../css/case-body-black.css?v=1">
 </head>
 <body>
 
@@ -139,7 +140,7 @@
   <!-- Metrics Banner -->
   <section class="cs-metrics-banner">
     <div class="container">
-      <div class="cs-metrics-banner-grid" style="grid-template-columns: repeat(4, 1fr);">
+      <div class="cs-metrics-banner-grid cs-metrics-banner-grid-4">
         <div class="cs-banner-metric">
           <div class="val">+1,631%</div>
           <div class="lbl">Impressions (491 &rarr; 8.5K)</div>
@@ -236,7 +237,7 @@
               <span class="phase-badge">Phase 01</span>
               <h4 class="phase-item-title">Crawl Budget Reclamation & XML Hierarchy Restructuring</h4>
             </div>
-            <p style="font-size: 0.92rem; color: var(--ink-secondary);">Eliminated server crawl bottlenecks by stripping parameter URLs, fixing canonical loop errors, and rebuilding sitemaps into segmented 1,000-URL clusters.</p>
+            <p class="phase-intro">Eliminated server crawl bottlenecks by stripping parameter URLs, fixing canonical loop errors, and rebuilding sitemaps into segmented 1,000-URL clusters.</p>
             <ul class="phase-deliverables">
               <li>Configured strict robots.txt disallow rules for sorting parameters and checkout sessions.</li>
               <li>Rebuilt segmented XML sitemaps and submitted them in Google Search Console.</li>
@@ -249,7 +250,7 @@
               <span class="phase-badge">Phase 02</span>
               <h4 class="phase-item-title">Mubashar Sharif Programmatic Content Autopilot Deployment</h4>
             </div>
-            <p style="font-size: 0.92rem; color: var(--ink-secondary);">Engineered a custom programmatic publishing engine that ingested raw product data and generated unique, conversion-optimized copy for thousands of thin catalog SKUs.</p>
+            <p class="phase-intro">Engineered a custom programmatic publishing engine that ingested raw product data and generated unique, conversion-optimized copy for thousands of thin catalog SKUs.</p>
             <ul class="phase-deliverables">
               <li>Programmatically enriched every SKU with blade steel specifications, handle ergonomics, and specific outdoor use-cases.</li>
               <li>Generated dynamic, search-intent FAQs on product templates answering buyer questions before purchase.</li>
@@ -262,7 +263,7 @@
               <span class="phase-badge">Phase 03</span>
               <h4 class="phase-item-title">High-Intent Brand Hub Silo Architecture</h4>
             </div>
-            <p style="font-size: 0.92rem; color: var(--ink-secondary);">Created high-authority brand landing hubs for priority manufacturers to organize crawl paths and establish topical dominance across outdoor equipment categories.</p>
+            <p class="phase-intro">Created high-authority brand landing hubs for priority manufacturers to organize crawl paths and establish topical dominance across outdoor equipment categories.</p>
             <ul class="phase-deliverables">
               <li>Architected dedicated brand index pages for top lines (Boker, Microtech, Joker Bushcraft, Douk-Douk).</li>
               <li>Implemented automated contextual breadcrumbs and cross-product recommendation grids.</li>
@@ -275,7 +276,7 @@
               <span class="phase-badge">Phase 04</span>
               <h4 class="phase-item-title">Enterprise Schema.org JSON-LD Rich Data Integration</h4>
             </div>
-            <p style="font-size: 0.92rem; color: var(--ink-secondary);">Embedded comprehensive schema markup directly into the WooCommerce template layer to qualify pages for Google Merchant features and AI answer engines.</p>
+            <p class="phase-intro">Embedded comprehensive schema markup directly into the WooCommerce template layer to qualify pages for Google Merchant features and AI answer engines.</p>
             <ul class="phase-deliverables">
               <li>Injected complete Product, Offer, InStock, PriceSpecification, and Brand JSON-LD schemas.</li>
               <li>Verified schema compliance with Google Rich Results Test to secure pricing and inventory SERP badges.</li>
@@ -288,7 +289,7 @@
               <span class="phase-badge">Phase 05</span>
               <h4 class="phase-item-title">Search Console Monitoring & Index Verification</h4>
             </div>
-            <p style="font-size: 0.92rem; color: var(--ink-secondary);">Used Google Search Console reports to track indexation status, crawl activity and validation warnings.</p>
+            <p class="phase-intro">Used Google Search Console reports to track indexation status, crawl activity and validation warnings.</p>
             <ul class="phase-deliverables">
               <li>Tracked indexed page counts in the Search Console Pages report (about 4,000 to 12.2K by 21 August 2026).</li>
               <li>Tracked impression velocity and keyword position shifts across Midwest outdoor buyer queries.</li>
@@ -302,10 +303,11 @@
       <section class="matrix-container" id="matrix">
         <div class="matrix-header">
           <h3>Before vs After Reality Matrix</h3>
-          <p style="color: var(--ink-tertiary); font-size: 0.92rem;">Direct comparison of metrics before and after the SEO Autopilot deployment.</p>
+          <p class="matrix-note">Direct comparison of metrics before and after the SEO Autopilot deployment.</p>
         </div>
 
-        <table class="matrix-table">
+        <div class="matrix-scroll">
+          <table class="matrix-table">
           <thead>
             <tr>
               <th>Measured Dimension</th>
@@ -353,6 +355,7 @@
             </tr>
           </tbody>
         </table>
+        </div>
       </section>
 
       <!-- 5. Operational Visual Banner -->
@@ -370,7 +373,7 @@
       <!-- 6. Proof Gallery -->
       <section class="proof-section" id="proof">
         <h3>Google Search Console & Revenue Captures</h3>
-        <p style="color: var(--ink-secondary); margin-bottom: 1.5rem;">Click any screenshot to inspect the official GSC data in full resolution.</p>
+        <p class="proof-note">Click any screenshot to inspect the official GSC data in full resolution.</p>
 
         <div class="proof-grid">
           <div class="proof-card" data-full-img="../../assets/images/michigan-gsc-performance-comparison.png">
@@ -536,6 +539,6 @@
     </div>
   </footer>
 
-  <script src="../../js/main.js?v=8"></script>
+  <script src="../../js/main.js?v=9"></script>
 </body>
 </html>
