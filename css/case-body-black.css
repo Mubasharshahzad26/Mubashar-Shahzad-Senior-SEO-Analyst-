@@ -188,3 +188,73 @@
 @media (max-width: 768px) {
   .cs-metrics-banner-grid.cs-metrics-banner-grid-4 { grid-template-columns: 1fr; }
 }
+
+/* Proof placed beside the claim it supports (inside the Outcome, Strategy, Before/After boxes and under the banners) */
+.cs-main-col .inline-proofs {
+  margin-top: 1.75rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--bx-line);
+}
+.cs-main-col .inline-proofs-head {
+  margin-bottom: 0.9rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--bx-accent);
+}
+.cs-main-col .inline-proofs-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; align-items: start; }
+.cs-main-col .inline-proofs-grid.cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.cs-main-col .inline-proofs .proof-card { grid-column: auto !important; background: var(--bx-inner); }
+.cs-main-col .inline-proofs .proof-img-wrap { height: auto; aspect-ratio: auto !important; background: #0b0d11; }
+.cs-main-col .inline-proofs .proof-img { display: block; width: 100%; height: auto; object-fit: contain; }
+.cs-main-col .inline-proofs .proof-details { padding: 0.9rem 1.1rem 1.1rem; }
+.cs-main-col .inline-proofs .proof-figure { font-size: 1.05rem; }
+.cs-main-col .inline-proofs .proof-caption { font-size: 0.82rem; line-height: 1.5; }
+/* A group that sits right under a banner or another box gets the same spacing as a box */
+.cs-main-col > .inline-proofs { margin: -0.5rem 0 2rem; padding: 1.5rem; background: var(--bx-bg); border: 1px solid var(--bx-line); border-radius: var(--radius-lg); }
+.cs-main-col .phase-item .inline-proofs { margin-top: 1.25rem; }
+
+/* "View proof" link next to a metric in the before/after table */
+.cs-main-col .proof-link {
+  display: block;
+  width: max-content;
+  margin-top: 0.4rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--bx-accent);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(0, 223, 162, 0.4);
+  cursor: pointer;
+}
+.cs-main-col .proof-link:hover { border-bottom-color: var(--bx-accent); }
+
+@media (max-width: 768px) {
+  .cs-main-col .inline-proofs-grid.cols-2 { grid-template-columns: minmax(0, 1fr); }
+  .cs-main-col > .inline-proofs { padding: 1.25rem; }
+}
+
+
+/* Five-metric banner (Remit Choice): 5 columns on desktop, 3 on tablets, 2 on phones (last one spans both) */
+.cs-metrics-banner-grid.cs-metrics-banner-grid-5 { grid-template-columns: repeat(5, 1fr); gap: 1.25rem; }
+.cs-metrics-banner-grid-5 .cs-banner-metric .val { font-size: 2.25rem; }
+@media (max-width: 1024px) {
+  .cs-metrics-banner-grid.cs-metrics-banner-grid-5 { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 600px) {
+  .cs-metrics-banner-grid.cs-metrics-banner-grid-5 { grid-template-columns: repeat(2, 1fr); }
+  .cs-metrics-banner-grid-5 .cs-banner-metric:last-child { grid-column: 1 / -1; }
+  .cs-metrics-banner-grid-5 .cs-banner-metric .val { font-size: 1.9rem; }
+}
+
+/* Results table with a Source column: wrap long text instead of stretching the table */
+.cs-main-col .matrix-table.matrix-5 { min-width: 760px; table-layout: fixed; }
+.cs-main-col .matrix-table.matrix-5 th { white-space: normal; }
+.cs-main-col .matrix-table.matrix-5 th:nth-child(1) { width: 17%; }
+.cs-main-col .matrix-table.matrix-5 th:nth-child(2) { width: 17%; }
+.cs-main-col .matrix-table.matrix-5 th:nth-child(3) { width: 26%; }
+.cs-main-col .matrix-table.matrix-5 th:nth-child(4) { width: 15%; }
+.cs-main-col .matrix-table.matrix-5 th:nth-child(5) { width: 25%; }
+.cs-main-col .matrix-table.matrix-5 td { vertical-align: top; overflow-wrap: anywhere; }
+.cs-main-col .matrix-table.matrix-5 .metric-delta { white-space: normal; border-radius: 12px; line-height: 1.35; font-size: 0.8rem; padding: 0.3rem 0.6rem; }
+.cs-main-col .matrix-table td.metric-source { color: var(--bx-muted); font-size: 0.82rem; line-height: 1.45; font-weight: 500; }

@@ -196,3 +196,13 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 })();
+
+// "View proof" links in the before/after table open the matching screenshot in the lightbox
+(function initProofLinks() {
+  document.querySelectorAll('.proof-link[data-proof]').forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      var card = document.getElementById(link.getAttribute('data-proof'));
+      if (card) { e.preventDefault(); card.click(); }
+    });
+  });
+})();
