@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/sitemap.xml
