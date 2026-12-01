@@ -842,17 +842,31 @@ section, header, footer, main {
 }
 
 .case-card-thumb {
-  aspect-ratio: 16 / 9 !important;
-  background: #f5f3ff !important;
+  aspect-ratio: 21 / 10 !important;
+  background: linear-gradient(180deg, #f6f4ff 0%, #f1faf6 100%) !important;
   border-bottom: 1px solid var(--sr-border) !important;
+  padding: 0.7rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   overflow: hidden;
 }
 
 .case-card-thumb img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: top center;
+  width: auto !important;
+  height: auto !important;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain !important;
+  object-position: center !important;
+  border-radius: 10px;
+  border: 1px solid rgba(108, 71, 255, 0.14);
+  box-shadow: 0 6px 18px rgba(17, 19, 26, 0.1);
+  transition: transform 0.25s ease;
+}
+
+.case-card:hover .case-card-thumb img {
+  transform: scale(1.015);
 }
 
 .case-card-content {
