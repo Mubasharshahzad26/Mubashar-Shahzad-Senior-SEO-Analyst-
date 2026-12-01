@@ -11,7 +11,7 @@
       document.body.style.overflow = '';
       if (opener) opener.focus();
     };
-    document.querySelectorAll('.ap-fig button').forEach(function (b) {
+    document.querySelectorAll('.ap-fig button, .ap-hero-shot button').forEach(function (b) {
       b.addEventListener('click', function () {
         opener = b;
         img.src = b.getAttribute('data-full');
