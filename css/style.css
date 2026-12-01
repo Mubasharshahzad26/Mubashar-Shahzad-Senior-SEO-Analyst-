@@ -1929,3 +1929,9 @@ img {
   background: #090a0f !important;
   color: #ffffff !important;
 }
+
+.related{padding:2.5rem 0;border-top:1px solid var(--border-light)}
+.related h2{font-size:1.3rem;margin:0 0 .8rem}
+.related ul,.toc ul{list-style:none;padding:0;margin:.5rem 0 0;display:grid;gap:.4rem}
+.related a,.toc a{color:var(--primary-purple);font-weight:600}
+.toc{background:#f8faff;border:1px solid var(--border-light);border-radius:var(--radius-md);padding:1rem 1.2rem;margin:1.2rem 0}

@@ -1,11 +1,11 @@
-<img src="assets/mubashar-sharif-senior-seo-analyst.webp" alt="Mubashar Sharif, SEO Manager" width="140" align="right">
+<img src="assets/mubashar-sharif-senior-seo-analyst.webp" alt="Mubashar Sharif, SEO Team Lead" width="140" align="right">
 
 # Mubashar Sharif
 
-**SEO Team Lead & Manager · Creator of SEO Autopilot**
+**SEO Team Lead · Creator of SEO Autopilot**
 Daska, Punjab, Pakistan · Works US business hours
 
-I'm an SEO Team Lead and Manager with 4+ years in SEO (since 2022) of hands-on technical, eCommerce and local SEO for clients in the USA, UK, UAE and Pakistan. I started in 2022, led SEO teams of up to 8 from 2024, and was the only SEO on two US WooCommerce stores in 2026. I built SEO Autopilot, a tool that rewrites thin product pages for WooCommerce catalogs.
+I'm an SEO Team Lead with 4+ years in SEO (since 2022) of hands-on technical, eCommerce and local SEO for clients in the USA, UK, UAE and Pakistan. I started in 2022, led SEO teams of up to 8 from 2024, and was the only SEO on two US WooCommerce stores in 2026. I built SEO Autopilot, a tool that rewrites thin product pages for WooCommerce catalogs.
 
 [Email me](mailto:mubasharshahzad726@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mubashar-sharif-senior-seo-analyst/)
 

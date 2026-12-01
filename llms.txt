@@ -1,0 +1,18 @@
+# Mubashar Sharif
+
+> SEO Team Lead based in Daska, Punjab, Pakistan. 4+ years (since 2022) in eCommerce, technical, local, international and AI-search SEO for clients in the USA, UK, UAE and Pakistan. Led SEO teams of 4 to 8. Built SEO Autopilot, a tool that rewrites thin WooCommerce product pages. Every case study names its data source and date window, and states what it cannot prove.
+
+## Core pages
+- [Portfolio home](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/): overview, recruiter FAQ, experience, skills
+- [How I approach SEO](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/approach/): strategy, audits, technical, local, eCommerce, international, AEO/GEO/LLM SEO
+- [SEO Autopilot](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/seo-autopilot/): what it is, run log, limits and guardrails
+- [CV](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/mubashar-sharif-cv.html)
+
+## Case studies
+- [SMK Store](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/case-studies/smk-store/): eCommerce SEO on a 35,000-product WooCommerce store
+- [Michigan Sports Outdoor](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/case-studies/michigan-sports-outdoor/): indexation recovery after a de-indexing event
+- [Remit Choice](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/case-studies/remit-choice/): international SEO for a UK remittance brand
+- [Mammoth Roofing](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/case-studies/mammoth-roofing/): local SEO across four Texas locations
+
+## Contact
+- LinkedIn: https://www.linkedin.com/in/mubashar-sharif-senior-seo-analyst/
