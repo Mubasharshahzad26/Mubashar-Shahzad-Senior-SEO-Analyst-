@@ -1935,3 +1935,21 @@ img {
 .related ul,.toc ul{list-style:none;padding:0;margin:.5rem 0 0;display:grid;gap:.4rem}
 .related a,.toc a{color:var(--primary-purple);font-weight:600}
 .toc{background:#f8faff;border:1px solid var(--border-light);border-radius:var(--radius-md);padding:1rem 1.2rem;margin:1.2rem 0}
+
+
+/* Header responsiveness: collapse to the hamburger before the links can overflow */
+.nav-links{gap:1.4rem}
+.nav-link,.nav-actions .btn{white-space:nowrap}
+.nav-wrapper{gap:1rem}
+@media (max-width:1279px){
+  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:flex-start;gap:1rem;padding:1.25rem 1.5rem;border-bottom:1px solid rgba(0,0,0,.08);box-shadow:0 10px 30px rgba(0,0,0,.12);max-height:calc(100vh - 70px);overflow-y:auto}
+  .nav-links.active{display:flex}
+  .nav-link{font-size:1rem;color:#090a0f}
+  .mobile-toggle{display:block}
+}
+@media (max-width:480px){
+  .brand-title{display:none}
+  .brand-name{font-size:.98rem;white-space:nowrap}
+  .nav-actions{gap:.4rem}
+  .nav-actions .btn-secondary{padding:.4rem .7rem;font-size:.8rem}
+}

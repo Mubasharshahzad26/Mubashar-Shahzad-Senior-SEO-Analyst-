@@ -6,6 +6,7 @@
 - [Portfolio home](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/): overview, recruiter FAQ, experience, skills
 - [How I approach SEO](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/approach/): strategy, audits, technical, local, eCommerce, international, AEO/GEO/LLM SEO
 - [SEO Autopilot](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/seo-autopilot/): what it is, run log, limits and guardrails
+- [Work samples (57 original client deliverables)](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/work-samples/): unedited PDFs, screenshots and sheets from client projects
 - [CV](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/mubashar-sharif-cv.html)
 
 ## Case studies
