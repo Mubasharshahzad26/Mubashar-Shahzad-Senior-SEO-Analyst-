@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>How to Fix Thin Product Pages on 35,000-SKU WooCommerce Stores | Mubashar Sharif</title>
+<meta content="Practical eCommerce SEO playbook for recovering de-indexed WooCommerce catalogs, preventing thin/duplicate content, cutting LCP from 12s to 3.5s, and enforcing quality gates." name="description"/>
+<meta content="Mubashar Sharif" name="author"/>
+<link href="https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/blog/ecommerce-indexation-scale-playbook/" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="How to Fix Thin Product Pages on 35,000-SKU WooCommerce Stores" property="og:title"/>
+<meta content="Field playbook from owning two 35,000-SKU US WooCommerce stores: crawl hygiene, product-grounded AI scoring, daily caps, and cohort validation." property="og:description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet"/>
+<link href="../../css/style.css?v=10" rel="stylesheet"/>
+<link href="../../css/semrush-theme.css?v=1" rel="stylesheet"/>
+<link href="../../favicon.svg" rel="icon" type="image/svg+xml"/>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"How to Fix Thin Product Pages on 35,000-SKU WooCommerce Stores Without Triggering Scaled Content Penalties","author":{"@type":"Person","name":"Mubashar Sharif","url":"https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/"},"dateModified":"2026-12-01","mainEntityOfPage":"https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/blog/ecommerce-indexation-scale-playbook/"}
+</script>
+</head>
+<body>
+<header class="site-header">
+<div class="container nav-wrapper">
+<a class="brand-badge" href="../../index.html">
+<img alt="Mubashar Sharif" class="brand-avatar" height="192" src="../../assets/images/avatar-192.webp" width="192"/>
+<div class="brand-info"><span class="brand-name">Mubashar Sharif</span><span class="brand-title">SEO Team Lead</span></div>
+</a>
+<nav><ul class="nav-links">
+<li><a class="nav-link" href="../../case-studies/index.html">Case Studies</a></li>
+<li><a class="nav-link" href="../../seo-autopilot/index.html">SEO Autopilot</a></li>
+<li><a class="nav-link" href="../../work-samples/index.html">Work Samples</a></li>
+<li><a class="nav-link active" href="../index.html">Blog</a></li>
+</ul></nav>
+<div class="nav-actions">
+<a class="btn btn-mint btn-sm" href="mailto:mubasharshahzad726@gmail.com">Contact</a>
+<a class="btn btn-secondary btn-sm" href="../index.html">← All Articles</a>
+<button aria-label="Toggle navigation" class="mobile-toggle"><svg fill="none" height="24" stroke="currentColor" viewbox="0 0 24 24" width="24"><path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></button>
+</div>
+</div>
+</header>
+
+<section class="art-hero">
+<div class="container">
+<nav aria-label="Breadcrumb" class="art-crumb"><a href="../../index.html">Home</a> › <a href="../index.html">Blog</a> › eCommerce SEO Playbook</nav>
+<span class="pf-kicker"><span class="pf-kicker-dot"></span>eCommerce SEO · Technical Scale</span>
+<h1>How to Fix Thin Product Pages on 35,000-SKU WooCommerce Stores Without Triggering Google Scaled Content Penalties</h1>
+<p class="art-lede">Large catalog imports almost always suffer the same failure: two-line manufacturer blurbs, missing RankMath titles/metas, out-of-stock zombie URLs, and 10+ second mobile LCP. Here is the exact technical-first sequence I used as sole SEO owner of two US WooCommerce stores.</p>
+<div class="art-byline">
+<span class="art-byline-author"><img alt="Mubashar Sharif" src="../../assets/images/avatar-192.webp"/>Mubashar Sharif</span>
+<span>SEO Team Lead · Momento Digital Agency</span>
+<span>7 min read · Updated Dec 2026</span>
+</div>
+</div>
+</section>
+
+<div class="container art-shell">
+<article class="art-body">
+<h2 id="root-cause">1. Why Large WooCommerce Catalogs Get De-Indexed</h2>
+<p>When a store imports 30,000+ SKUs via supplier CSV or distributor feeds, Googlebot discovers thousands of thin product pages in days. Without unique product context, clean specs tables, or proper canonical/parameter rules, Search Console's <em>"Crawled – currently not indexed"</em> and <em>"Discovered – currently not indexed"</em> buckets explode.</p>
+<p>On <a href="../../case-studies/michigan-sports-outdoor/index.html">Michigan Sports Outdoor</a> (34,575 catalog products), a de-indexing wave left only ~4,000 pages in Google's index. Meanwhile on <a href="../../case-studies/smk-store/index.html">SMK Store</a> (~35,000 products), mobile Largest Contentful Paint sat at roughly 12 seconds alongside thousands of low-stock and unoptimized pages.</p>
+
+<div class="art-callout">
+<strong>Key Principle:</strong> Never run programmatic or AI content generation on top of broken crawl hygiene. Fix out-of-stock indexing rules, sitemap bloat, and Core Web Vitals <em>first</em>, or you waste crawl budget scaling pages Google already refuses to keep.
+</div>
+
+<h2 id="order-of-operations">2. The Five-Step Order of Operations</h2>
+<div class="art-table-wrap">
+<table class="art-table">
+<thead><tr><th>Phase</th><th>Action</th><th>Measured Outcome / Control</th></tr></thead>
+<tbody>
+<tr><td><strong>1. Speed &amp; CWV</strong></td><td>Trim render-blocking JS/CSS, optimize product hero images to WebP, defer heavy plugins</td><td>SMK Store LCP improved from <strong>12s → 3.5s</strong></td></tr>
+<tr><td><strong>2. Crawl Waste Triage</strong></td><td>Clean XML sitemaps; block/skip pages missing image, price, or purchasable stock</td><td>Zero empty-shell pages pushed to WooCommerce</td></tr>
+<tr><td><strong>3. Grounded Copy Gate</strong></td><td>Generate RankMath titles, metas, specs tables &amp; FAQ schema strictly from real SKU attributes</td><td>Quality score out of 100 required pre-publish</td></tr>
+<tr><td><strong>4. Brand-by-Brand &amp; Throttled Rollout</strong></td><td>Start with dry-runs (2 items), live 5-item batches, then controlled daily publish queues</td><td>28,236 publish ops across 49,390 attempts logged</td></tr>
+<tr><td><strong>5. Cohort Verification</strong></td><td>Track touched vs comparable untouched products over clean 28-day GSC windows</td><td>Isolates real organic click/CTR lift cleanly</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="guardrails">3. Guardrails That Separate Real Merchandising from "Scaled Content"</h2>
+<p>Google's spam policies punish mass-produced filler that adds zero shopper value. When I engineered <a href="../../seo-autopilot/index.html">SEO Autopilot</a>, I built explicit non-negotiable gates before a single WooCommerce payload goes live:</p>
+<ul>
+<li><strong>Zero-guess grounding:</strong> Prompts read the SKU's verified price, stock, category, and specs — never invented warranty or performance claims.</li>
+<li><strong>HTML structure built for buyers &amp; AI Overviews:</strong> Specs tables, quick-take verdict cards, verified image ALT text, and schema markup (<a href="https://www.searchprex.com/resources/solution/schema-generator" rel="noopener" target="_blank">SearchPrex Schema Generator</a>).</li>
+<li><strong>Sitemaps over restricted Indexing API:</strong> Store URLs update naturally through clean XML sitemaps and RSS Merchant feeds rather than abusing Google's restricted Indexing API.</li>
+<li><strong>Weekly Search Console striking-distance triage:</strong> Pages sitting at positions 10–15 get title/CTR upgrades first (testable right in the <a href="../../index.html#seo-tools">SERP Simulator</a>), while positions 21–50 receive deeper topical/spec expansion.</li>
+</ul>
+
+<h2 id="honest-attribution">4. Honest Measurement Discipline</h2>
+<p>On Michigan Sports Outdoor, indexed pages recovered from roughly 4,000 to <strong>12.2K</strong> (by 21 Aug 2026), and US clicks rose from 224 to 322 (CTR 3.7% → 5.1%). On SMK Store, monthly net sales rose from $5,832 to $19,100 across all channels (Apr–Jun 2026), though I explicitly note that WooCommerce net sales did not split out organic revenue and ran alongside CWV, schema, and brand-cluster work.</p>
+<p>For any new eCommerce client in 2026+, set up GA4 organic revenue tracking and Search Console cohort splits on day one so SEO attribution stays bulletproof.</p>
+</article>
+
+<aside class="art-aside">
+<div class="art-aside-card">
+<h4>In This Playbook</h4>
+<ul class="art-toc">
+<li><a href="#root-cause">1. Why Large Catalogs De-Index</a></li>
+<li><a href="#order-of-operations">2. Five-Step Execution Sequence</a></li>
+<li><a href="#guardrails">3. Scaled Content Guardrails</a></li>
+<li><a href="#honest-attribution">4. Attribution &amp; Cohort Checks</a></li>
+</ul>
+</div>
+<div class="art-aside-card">
+<h4>Related Proof &amp; Tools</h4>
+<p style="font-size:0.84rem;color:#43495b;line-height:1.5;margin-bottom:0.85rem;">Inspect the full run log, tool screenshots, and store case studies behind this article.</p>
+<div style="display:grid;gap:0.5rem;">
+<a class="btn btn-sr-purple btn-sm" href="../../seo-autopilot/index.html">SEO Autopilot Breakdown →</a>
+<a class="btn btn-sr-light btn-sm" href="../../case-studies/smk-store/index.html">SMK Store Case Study →</a>
+<a class="btn btn-sr-light btn-sm" href="../../case-studies/michigan-sports-outdoor/index.html">Michigan Sports Case Study →</a>
+<a class="btn btn-sr-light btn-sm" href="https://www.searchprex.com/resources/woocommerce-seo-checklist" rel="noopener" target="_blank">SearchPrex WooCommerce Checklist ↗</a>
+</div>
+</div>
+</aside>
+</div>
+
+<footer class="site-footer">
+<div class="container"><div class="footer-bottom"><div>© 2026 Mubashar Sharif</div><div><a href="../index.html">← All Articles</a> • <a href="../../index.html">Home</a></div></div></div>
+</footer>
+<script src="../../js/main.js?v=9"></script>
+</body>
+</html>
