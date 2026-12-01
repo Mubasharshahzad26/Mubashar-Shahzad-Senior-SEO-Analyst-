@@ -5,9 +5,9 @@
   gap: 0.9rem;
   margin-bottom: 1.75rem;
   padding: 1.1rem 1.25rem;
-  background: #f8fafc;
-  border: 1px solid #e2e8f0;
-  border-radius: 14px;
+  background: linear-gradient(135deg, #f6f4ff 0%, #f1faf6 100%);
+  border: 1px solid #dfd8fc;
+  border-radius: 16px;
 }
 
 .ws-toolbar-top {
@@ -53,14 +53,15 @@
 }
 
 .ws-pill.active {
-  background: #0f172a;
-  border-color: #0f172a;
+  background: #6c47ff;
+  border-color: #6c47ff;
   color: #ffffff;
+  box-shadow: 0 4px 12px rgba(108, 71, 255, 0.24);
 }
 
 .ws-pill.ws-pill-topic.active {
-  background: #059669;
-  border-color: #059669;
+  background: #00b386;
+  border-color: #00b386;
   color: #ffffff;
 }
 
@@ -118,22 +119,22 @@
   display: flex;
   flex-direction: column;
   background: #ffffff;
-  border: 1px solid #e3e7ee;
-  border-radius: 14px;
+  border: 1.5px solid #e6e2f4;
+  border-radius: 16px;
   overflow: hidden;
   text-decoration: none;
   color: inherit;
   cursor: pointer;
-  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
   text-align: left;
   padding: 0;
   font-family: inherit;
 }
 
 .ws-card:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 12px 28px rgba(15, 20, 36, 0.11);
-  border-color: #cbd5e1;
+  transform: translateY(-4px);
+  box-shadow: 0 16px 34px rgba(108, 71, 255, 0.14);
+  border-color: #6c47ff;
 }
 
 .ws-thumb-wrap {

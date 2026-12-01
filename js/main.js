@@ -121,7 +121,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // 6. Smooth Scroll for Table of Contents Links
+  // 6. Smooth Scroll for Table of Contents Links & Auto-open Drawers
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
       const targetId = this.getAttribute('href');
@@ -129,6 +129,12 @@ document.addEventListener('DOMContentLoaded', () => {
         const targetElem = document.querySelector(targetId);
         if (targetElem) {
           e.preventDefault();
+          if (targetElem.tagName === 'DETAILS') {
+            targetElem.open = true;
+          } else {
+            const innerDrawer = targetElem.querySelector('details.pf-drawer');
+            if (innerDrawer) innerDrawer.open = true;
+          }
           targetElem.scrollIntoView({
             behavior: 'smooth',
             block: 'start'
@@ -137,6 +143,44 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   });
+
+  // 7. Semrush Light-Purple Scroll Reveal Animations (zero-stuck guarantee)
+  document.documentElement.classList.add('js-ready');
+  const revealNodes = document.querySelectorAll('[data-reveal]');
+  if (revealNodes.length) {
+    const revealVisibleNow = () => {
+      revealNodes.forEach((el) => {
+        if (el.classList.contains('is-visible')) return;
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight + 80) {
+          el.classList.add('is-visible');
+        }
+      });
+    };
+
+    if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.01, rootMargin: '180px 0px 180px 0px' });
+      revealNodes.forEach((el, idx) => {
+        el.style.transitionDelay = `${Math.min((idx % 3) * 35, 70)}ms`;
+        io.observe(el);
+      });
+      revealVisibleNow();
+      window.addEventListener('hashchange', revealVisibleNow);
+      window.addEventListener('scroll', revealVisibleNow, { passive: true });
+      setTimeout(() => {
+        revealNodes.forEach((el) => el.classList.add('is-visible'));
+      }, 1200);
+    } else {
+      revealNodes.forEach((el) => el.classList.add('is-visible'));
+    }
+  }
 
 });
 

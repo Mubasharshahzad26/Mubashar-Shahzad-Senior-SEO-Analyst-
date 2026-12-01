@@ -8,7 +8,7 @@
 
   const basePath = root.dataset.base || '';
   const isHubPage = root.dataset.mode === 'full';
-  const FEATURED_LIMIT = 12;
+  const FEATURED_LIMIT = 6;
 
   const catalog = window.SAMPLES_CATALOG;
   const sheetCache = {};
@@ -111,7 +111,21 @@
     let visible = matches;
     if (isDefaultHomeView) {
       const featured = matches.filter((m) => m.featured);
-      visible = featured.length >= FEATURED_LIMIT ? featured.slice(0, FEATURED_LIMIT) : matches.slice(0, FEATURED_LIMIT);
+      const pool = featured.length ? featured : matches;
+      const picked = [];
+      const seenFormats = new Set();
+      for (const item of pool) {
+        if (!seenFormats.has(item.format)) {
+          picked.push(item);
+          seenFormats.add(item.format);
+        }
+        if (picked.length === FEATURED_LIMIT) break;
+      }
+      for (const item of pool) {
+        if (picked.length >= FEATURED_LIMIT) break;
+        if (!picked.includes(item)) picked.push(item);
+      }
+      visible = picked;
     }
 
     const formatPillsHtml = Object.keys(FORMAT_LABELS)
@@ -172,7 +186,7 @@
             <span class="ws-count-note">Showing ${visible.length} of ${matches.length} matching samples (${catalog.length} total original files)</span>
             ${
               state.showAll && state.format === 'all' && state.category === 'all' && !state.query
-                ? `<button type="button" class="btn btn-outline-dark btn-sm" id="ws-collapse-btn">Show featured 12 only</button>`
+                ? `<button type="button" class="btn btn-outline-dark btn-sm" id="ws-collapse-btn">Show featured 6 only</button>`
                 : ''
             }
             <a href="${resolveUrl('work-samples/index.html')}" class="btn btn-outline-dark btn-sm">Open Full Samples Vault &rarr;</a>
