@@ -535,21 +535,15 @@ section, header, footer, main {
 }
 
 .pf-float-1 {
-  top: 10px;
-  left: -30px;
+  top: 14px;
+  left: -26px;
   animation: pfFloatSlow 6s ease-in-out infinite;
 }
 
 .pf-float-2 {
-  top: 20px;
+  top: 124px;
   right: -24px;
   animation: pfFloatAlt 6.8s ease-in-out infinite;
-}
-
-.pf-float-3 {
-  top: 132px;
-  left: -34px;
-  animation: pfFloatSlow 7.4s ease-in-out 0.8s infinite;
 }
 
 .pf-float-val {
@@ -1453,8 +1447,13 @@ section, header, footer, main {
     padding-right: 1rem !important;
     max-width: 100% !important;
   }
-  .nav-actions .btn-mint {
+  .nav-actions a[href^="mailto:"] {
     display: none !important;
+  }
+  .nav-actions .btn-mint:not([href^="mailto:"]) {
+    display: inline-flex !important;
+    padding: 0.38rem 0.72rem !important;
+    font-size: 0.76rem !important;
   }
   .nav-wrapper {
     gap: 0.5rem !important;
@@ -2468,5 +2467,352 @@ section, header, footer, main {
   }
   .blog-grid {
     grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* ---------- 5-Year SEO Vision Quote & Recruiter Tip Sheets ---------- */
+.vs-quote-card {
+  max-width: 1020px;
+  margin: 0 auto 2rem;
+  background: linear-gradient(155deg, #ffffff 0%, #f4f1ff 60%, #eefaf6 100%);
+  border: 1.5px solid var(--sr-purple-border);
+  border-radius: 24px;
+  padding: 2rem 2.25rem;
+  box-shadow: var(--sr-shadow-lg);
+  position: relative;
+  overflow: hidden;
+}
+
+.vs-quote-body {
+  border-left: 4px solid var(--sr-purple);
+  padding-left: 1.35rem;
+  margin-bottom: 1.4rem;
+}
+
+.vs-quote-text {
+  font-family: var(--font-display);
+  font-size: clamp(1.08rem, 1.8vw, 1.32rem);
+  font-weight: 700;
+  line-height: 1.58;
+  color: var(--sr-ink);
+  margin: 0;
+}
+
+.vs-quote-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--sr-purple-border);
+}
+
+.vs-tips-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.vs-tip-card {
+  background: #ffffff;
+  border: 1.5px solid var(--sr-purple-border);
+  border-radius: 20px;
+  padding: 1.45rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  box-shadow: var(--sr-shadow-sm);
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.vs-tip-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--sr-purple);
+  box-shadow: var(--sr-shadow-md);
+}
+
+.vs-tip-card h3 {
+  font-size: 1.1rem;
+  font-weight: 800;
+  margin: 0;
+  color: var(--sr-ink);
+}
+
+.vs-tip-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+.vs-tip-list li {
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: var(--sr-ink-2);
+  padding-left: 1.2rem;
+  position: relative;
+}
+
+.vs-tip-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--sr-mint);
+  font-weight: 800;
+}
+
+.vs-tip-foot {
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--sr-border);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.vs-tools-bar {
+  margin-top: 1.5rem;
+  padding: 0.9rem 1.25rem;
+  background: var(--sr-purple-tint);
+  border: 1px solid var(--sr-purple-border);
+  border-radius: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 0.85rem;
+  color: var(--sr-ink-2);
+}
+
+@media (max-width: 980px) {
+  .vs-tips-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .vs-quote-card {
+    padding: 1.4rem 1.25rem;
+  }
+}
+
+/* ---------- Detailed Case Studies: Light-Purple Unified Theme & Responsive Fix ---------- */
+.cs-detail-hero {
+  background:
+    radial-gradient(circle at 12% 18%, rgba(0, 200, 150, 0.12) 0%, transparent 45%),
+    radial-gradient(circle at 86% 24%, rgba(124, 92, 255, 0.16) 0%, transparent 50%),
+    linear-gradient(180deg, #faf9ff 0%, #ffffff 100%) !important;
+  color: var(--sr-ink) !important;
+  padding: 7.4rem 0 3.25rem !important;
+  border-bottom: 1px solid var(--sr-purple-border);
+}
+
+.cs-breadcrumb {
+  color: var(--sr-ink-3) !important;
+  flex-wrap: wrap;
+}
+
+.cs-breadcrumb a {
+  color: var(--sr-purple) !important;
+}
+
+.cs-detail-hero .card-badge {
+  background: var(--sr-purple-bg) !important;
+  color: var(--sr-purple) !important;
+  border: 1px solid var(--sr-purple-border) !important;
+}
+
+.cs-detail-title {
+  color: var(--sr-ink) !important;
+  font-size: clamp(1.75rem, 3.6vw, 2.95rem) !important;
+  line-height: 1.14 !important;
+  margin-bottom: 1.15rem !important;
+}
+
+.cs-detail-hero p {
+  color: var(--sr-ink-2) !important;
+  font-size: 1.06rem !important;
+}
+
+.cs-meta-grid {
+  background: #ffffff !important;
+  border: 1.5px solid var(--sr-purple-border) !important;
+  box-shadow: var(--sr-shadow-sm);
+  margin-top: 1.75rem !important;
+}
+
+.cs-meta-item .meta-label {
+  color: var(--sr-ink-3) !important;
+}
+
+.cs-meta-item .meta-val {
+  color: var(--sr-ink) !important;
+}
+
+.cs-metrics-banner {
+  background: var(--sr-purple-tint) !important;
+  border-bottom: 1px solid var(--sr-purple-border) !important;
+  padding: 1.75rem 0 !important;
+}
+
+.cs-banner-metric .val {
+  color: var(--sr-purple) !important;
+}
+
+.cs-banner-metric .lbl {
+  color: var(--sr-ink-2) !important;
+}
+
+.cs-detail-layout {
+  grid-template-columns: minmax(0, 1fr) 320px !important;
+  gap: 2.5rem !important;
+  padding: 3rem 0 !important;
+}
+
+.cs-detail-layout > * {
+  min-width: 0;
+  max-width: 100%;
+}
+
+/* Switch heavy black detail body cards to crisp Light-Purple Semrush cards */
+.cs-main-col {
+  --bx-bg: #ffffff;
+  --bx-inner: #faf9ff;
+  --bx-line: #e6e2f4;
+  --bx-text: #3d4354;
+  --bx-lead: #3d4354;
+  --bx-muted: #646b7d;
+  --bx-accent: #6c47ff;
+}
+
+.cs-main-col .box-outcome,
+.cs-main-col .box-challenge,
+.cs-main-col .box-strategy,
+.cs-main-col .matrix-container,
+.cs-main-col > .inline-proofs,
+.cs-main-col .pull-quote-box,
+.cs-main-col .takeaway-card,
+.cs-main-col .proof-card {
+  background: #ffffff !important;
+  border: 1.5px solid var(--sr-purple-border) !important;
+  box-shadow: var(--sr-shadow-sm) !important;
+}
+
+.cs-main-col .box-outcome {
+  border-left: 5px solid var(--sr-mint) !important;
+}
+
+.cs-main-col .box-challenge {
+  border-left: 5px solid #f59e0b !important;
+}
+
+.cs-main-col .box-strategy {
+  border-left: 5px solid var(--sr-purple) !important;
+}
+
+.cs-main-col .box-outcome h3,
+.cs-main-col .box-challenge h3,
+.cs-main-col .box-strategy h3,
+.cs-main-col .matrix-header h3,
+.cs-main-col .phase-item-title,
+.cs-main-col .takeaway-card h4,
+.cs-main-col .matrix-table td strong,
+.cs-main-col .matrix-table td.metric-after,
+.cs-main-col .highlights-list li strong,
+.cs-main-col .operational-text h4,
+.cs-main-col .pull-quote-text {
+  color: var(--sr-ink) !important;
+}
+
+.cs-main-col .phase-item {
+  background: var(--sr-purple-tint) !important;
+  border: 1px solid var(--sr-purple-border) !important;
+}
+
+.cs-main-col .phase-badge {
+  background: var(--sr-purple-bg) !important;
+  color: var(--sr-purple) !important;
+}
+
+.cs-main-col .matrix-table th {
+  color: var(--sr-ink) !important;
+  background: var(--sr-purple-bg);
+  border-bottom: 1.5px solid var(--sr-purple-border) !important;
+}
+
+.cs-main-col .metric-delta {
+  background: var(--sr-mint-bg) !important;
+  color: #047857 !important;
+  border-color: var(--sr-mint-border) !important;
+}
+
+.cs-main-col .proof-img-wrap {
+  background: #f5f3ff !important;
+}
+
+.cs-main-col .proof-figure,
+.cs-main-col .pull-quote-author,
+.cs-main-col .proof-link {
+  color: var(--sr-purple) !important;
+}
+
+.cs-main-col .operational-banner {
+  background: linear-gradient(155deg, #f6f4ff 0%, #effaf6 100%) !important;
+  border: 1.5px solid var(--sr-purple-border) !important;
+  color: var(--sr-ink) !important;
+}
+
+.sidebar-card {
+  border: 1.5px solid var(--sr-purple-border) !important;
+  box-shadow: var(--sr-shadow-sm) !important;
+}
+
+@media (max-width: 1024px) {
+  .cs-detail-layout {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 1.75rem !important;
+  }
+  .cs-meta-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .cs-detail-hero {
+    padding: 5.4rem 0 2.5rem !important;
+  }
+  .cs-detail-title {
+    font-size: 1.68rem !important;
+  }
+  .cs-meta-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    padding: 1rem !important;
+    gap: 0.85rem !important;
+  }
+  .cs-metrics-banner-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 1rem !important;
+  }
+  .cs-main-col .box-outcome,
+  .cs-main-col .box-challenge,
+  .cs-main-col .box-strategy,
+  .cs-main-col .matrix-container,
+  .cs-main-col .pull-quote-box {
+    padding: 1.25rem 1.05rem !important;
+  }
+  .cs-main-col .phase-header {
+    flex-direction: column;
+    align-items: flex-start !important;
+    gap: 0.4rem;
+  }
+  .cs-main-col .operational-text {
+    padding: 1.35rem 1.15rem !important;
+  }
+  .cs-main-col .matrix-table {
+    min-width: 480px !important;
+  }
+  .nav-actions .btn-copy-link {
+    display: none !important;
   }
 }
