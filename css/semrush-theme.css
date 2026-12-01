@@ -2767,3 +2767,130 @@ section, header, footer, main {
     display: none !important;
   }
 }
+
+/* NicheSEO PRO Evolution Strip inside #autopilot */
+.ap-evo-strip {
+  margin-top: 1.55rem;
+  padding: 1.35rem 1.45rem;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #faf9ff 0%, #f3f7ff 55%, #effaf6 100%);
+  border: 1.5px solid var(--sr-purple-border);
+  box-shadow: var(--sr-shadow-sm);
+}
+
+.ap-evo-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.ap-evo-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.24rem 0.68rem;
+  border-radius: 999px;
+  background: #ede9fe;
+  color: var(--sr-purple);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 0.42rem;
+}
+
+.ap-evo-title {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--sr-ink);
+  letter-spacing: -0.015em;
+  line-height: 1.3;
+}
+
+.ap-evo-sub {
+  margin: 0.3rem 0 0;
+  font-size: 0.88rem;
+  color: #43495b;
+  line-height: 1.5;
+  max-width: 72ch;
+}
+
+.ap-evo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.ap-evo-card {
+  background: #ffffff;
+  border: 1px solid #e6e3f5;
+  border-radius: 12px;
+  padding: 0.95rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.ap-evo-card.is-highlight {
+  border-color: rgba(108, 71, 255, 0.38);
+  background: linear-gradient(180deg, #ffffff 0%, #faf8ff 100%);
+}
+
+.ap-evo-step {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--sr-purple);
+}
+
+.ap-evo-card.is-highlight .ap-evo-step {
+  color: #008a66;
+}
+
+.ap-evo-card h4 {
+  margin: 0;
+  font-size: 0.96rem;
+  font-weight: 800;
+  color: var(--sr-ink);
+  line-height: 1.3;
+}
+
+.ap-evo-card p {
+  margin: 0;
+  font-size: 0.83rem;
+  color: #4a5165;
+  line-height: 1.48;
+}
+
+.ap-evo-foot {
+  margin-top: 0.95rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid #e6e3f5;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem 1rem;
+  font-size: 0.82rem;
+  color: #4a5165;
+}
+
+.ap-evo-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+@media (max-width: 900px) {
+  .ap-evo-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ap-evo-strip {
+    padding: 1.15rem 1rem;
+  }
+}
