@@ -2900,3 +2900,143 @@ section, header, footer, main {
 .hub-hero .spikefield-container {
   display: none !important;
 }
+
+/* Dedicated #nicheseo-pro section */
+.niche-card {
+  background: #ffffff;
+  border: 1.5px solid var(--sr-border);
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: var(--sr-shadow-md);
+}
+
+.niche-top-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.9fr);
+  gap: 1.5rem 2rem;
+  align-items: start;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--sr-border);
+}
+
+.niche-domain-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+  background: var(--sr-mint-bg);
+  border: 1px solid var(--sr-mint-border);
+  color: var(--sr-mint);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+  margin-bottom: 0.85rem;
+}
+
+.niche-domain-pill:hover {
+  background: #dff0e8;
+}
+
+.niche-purpose-box {
+  background: var(--sr-purple-tint);
+  border: 1px solid var(--sr-border);
+  border-radius: 14px;
+  padding: 1.25rem 1.35rem;
+}
+
+.niche-purpose-box h3 {
+  margin: 0 0 0.55rem;
+  font-size: 0.96rem;
+  font-weight: 800;
+  color: var(--sr-ink);
+}
+
+.niche-purpose-list {
+  margin: 0;
+  padding-left: 1.1rem;
+  display: grid;
+  gap: 0.45rem;
+  font-size: 0.86rem;
+  color: var(--sr-ink-2);
+  line-height: 1.5;
+}
+
+.niche-impact-head {
+  margin: 1.45rem 0 0.85rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+}
+
+.niche-impact-head h3 {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 800;
+  color: var(--sr-ink);
+}
+
+.niche-impact-head span {
+  font-size: 0.82rem;
+  color: var(--sr-ink-3);
+  font-weight: 600;
+}
+
+.niche-platform-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.niche-platform-card {
+  background: #fafaf9;
+  border: 1px solid var(--sr-border);
+  border-radius: 14px;
+  padding: 1.15rem 1.15rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.niche-platform-tag {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--sr-mint);
+}
+
+.niche-platform-card h4 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--sr-ink);
+}
+
+.niche-platform-card p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--sr-ink-2);
+  line-height: 1.55;
+}
+
+.niche-cta-row {
+  margin-top: 1.4rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+@media (max-width: 960px) {
+  .niche-top-grid,
+  .niche-platform-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .niche-card {
+    padding: 1.35rem 1.15rem;
+  }
+}
