@@ -5,10 +5,10 @@
 .cs-main-col {
   min-width: 0;                   /* lets the table scroll inside its box on phones instead of widening the page */
   --bx-bg: #0f1115;               /* same black as the metrics banner */
-  --bx-inner: #161a21;            /* cards nested inside a black box */
+  --bx-inner: #1c1c1c;            /* cards nested inside a black box */
   --bx-line: rgba(255, 255, 255, 0.09);
   --bx-text: #e5e7eb;
-  --bx-lead: #cbd5e1;
+  --bx-lead: #d4d4d4;
   --bx-muted: #9aa4b2;
   --bx-accent: var(--accent-mint);
 }
@@ -60,7 +60,7 @@
 .cs-main-col .phase-badge {
   flex-shrink: 0;
   white-space: nowrap;
-  background: rgba(0, 223, 162, 0.12);
+  background: rgba(31, 122, 88, 0.12);
   color: var(--bx-accent);
 }
 .cs-main-col .phase-item-title { color: #ffffff; }
@@ -96,9 +96,9 @@
 .cs-main-col .matrix-table td.metric-after { color: #ffffff; font-weight: 700; }
 .cs-main-col .metric-delta {
   white-space: nowrap;
-  background: rgba(0, 223, 162, 0.12);
+  background: rgba(31, 122, 88, 0.12);
   color: var(--bx-accent);
-  border: 1px solid rgba(0, 223, 162, 0.25);
+  border: 1px solid rgba(31, 122, 88, 0.25);
 }
 
 /* Proof screenshots (heading sits on the light page, cards are black) */
@@ -115,13 +115,13 @@
 .cs-main-col .proof-card:hover {
   transform: none;
   box-shadow: none;
-  border-color: rgba(0, 223, 162, 0.45);
+  border-color: rgba(31, 122, 88, 0.45);
 }
 /* Show the whole capture instead of cropping it; the full-size view opens on click */
 .cs-main-col .proof-img-wrap {
   height: auto;
   aspect-ratio: 16 / 10;
-  background: #0b0d11;
+  background: #1c1c1c;
 }
 .cs-main-col .proof-img { object-fit: contain; }
 .cs-main-col .proof-card:hover .proof-img { transform: none; }
@@ -206,7 +206,7 @@
 .cs-main-col .inline-proofs-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; align-items: start; }
 .cs-main-col .inline-proofs-grid.cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .cs-main-col .inline-proofs .proof-card { grid-column: auto !important; background: var(--bx-inner); }
-.cs-main-col .inline-proofs .proof-img-wrap { height: auto; aspect-ratio: auto !important; background: #0b0d11; }
+.cs-main-col .inline-proofs .proof-img-wrap { height: auto; aspect-ratio: auto !important; background: #1c1c1c; }
 .cs-main-col .inline-proofs .proof-img { display: block; width: 100%; height: auto; object-fit: contain; }
 .cs-main-col .inline-proofs .proof-details { padding: 0.9rem 1.1rem 1.1rem; }
 .cs-main-col .inline-proofs .proof-figure { font-size: 1.05rem; }
@@ -224,7 +224,7 @@
   font-weight: 600;
   color: var(--bx-accent);
   text-decoration: none;
-  border-bottom: 1px solid rgba(0, 223, 162, 0.4);
+  border-bottom: 1px solid rgba(31, 122, 88, 0.4);
   cursor: pointer;
 }
 .cs-main-col .proof-link:hover { border-bottom-color: var(--bx-accent); }

@@ -55,7 +55,7 @@
 
 .hub-hero-desc {
   font-size: 1.25rem;
-  color: #cbd5e1;
+  color: #d4d4d4;
   line-height: 1.6;
   margin-bottom: 2rem;
 }
@@ -70,8 +70,8 @@
 }
 
 .filter-pill {
-  background: #171b26;
-  color: #94a3b8;
+  background: #1c1c1c;
+  color: #111111;
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: var(--radius-full);
   padding: 0.55rem 1.25rem;
@@ -82,16 +82,16 @@
 }
 
 .filter-pill:hover {
-  border-color: #00dfa2;
+  border-color: #1f7a58;
   color: #ffffff;
 }
 
 .filter-pill.active {
-  background: #00dfa2;
-  color: #090a0f;
+  background: #1f7a58;
+  color: #1c1c1c;
   font-weight: 700;
-  border-color: #00dfa2;
-  box-shadow: 0 4px 14px rgba(0, 223, 162, 0.3);
+  border-color: #1f7a58;
+  box-shadow: 0 4px 14px rgba(31, 122, 88, 0.3);
 }
 
 /* ── Semrush-Style Case Study Cards Grid ── */
@@ -104,7 +104,7 @@
 
 /* Case Study Card (Unified High-Contrast Design System) */
 .case-card {
-  background: #171b26 !important;
+  background: #1c1c1c !important;
   border-radius: var(--radius-lg);
   overflow: hidden;
   border: 1px solid rgba(255, 255, 255, 0.08);
@@ -117,12 +117,12 @@
 
 .case-card:hover {
   transform: translateY(-5px);
-  border-color: rgba(0, 223, 162, 0.4) !important;
+  border-color: rgba(31, 122, 88, 0.4) !important;
   box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
 }
 
 .case-card-visual {
-  background: #1e2434 !important;
+  background: #1c1c1c !important;
   color: #ffffff !important;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
   padding: 1.75rem;
@@ -141,7 +141,7 @@
   left: 0;
   right: 0;
   height: 2px;
-  background: linear-gradient(90deg, #00dfa2, #06b6d4);
+  background: linear-gradient(90deg, #1f7a58, #1f7a58);
   opacity: 0.8;
 }
 
@@ -166,9 +166,9 @@
 }
 
 .card-badge {
-  background: rgba(0, 223, 162, 0.12) !important;
-  color: #00dfa2 !important;
-  border: 1px solid rgba(0, 223, 162, 0.3) !important;
+  background: rgba(31, 122, 88, 0.12) !important;
+  color: #1f7a58 !important;
+  border: 1px solid rgba(31, 122, 88, 0.3) !important;
   font-size: 0.72rem;
   font-weight: 700;
   padding: 0.35rem 0.75rem;
@@ -194,14 +194,14 @@
 
 .metric-sub-label {
   font-size: 0.85rem;
-  color: #94a3b8 !important;
+  color: #111111 !important;
   font-weight: 500;
   margin-top: 0.35rem;
 }
 
 .case-card-content {
   padding: 1.75rem;
-  background: #171b26 !important;
+  background: #1c1c1c !important;
   display: flex;
   flex-direction: column;
   flex-grow: 1;
@@ -229,12 +229,12 @@
 }
 
 .case-card:hover .case-card-title {
-  color: #00dfa2 !important;
+  color: #1f7a58 !important;
 }
 
 .case-card-summary {
   font-size: 0.92rem;
-  color: #94a3b8 !important;
+  color: #111111 !important;
   line-height: 1.6;
   margin-bottom: 1.25rem;
   flex-grow: 1;
@@ -246,7 +246,7 @@
   gap: 0.4rem;
   font-size: 0.875rem;
   font-weight: 700;
-  color: #00dfa2 !important;
+  color: #1f7a58 !important;
   margin-top: auto;
   transition: transform 0.2s ease;
 }
@@ -268,7 +268,7 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
-  border: 1px solid rgba(112, 71, 235, 0.4);
+  border: 1px solid rgba(17, 17, 17, 0.4);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
 }
 
@@ -279,7 +279,7 @@
 
 .case-card-magnet p {
   font-size: 0.95rem;
-  color: #cbd5e1;
+  color: #d4d4d4;
   margin-bottom: 1.75rem;
 }
 
@@ -410,16 +410,16 @@
 /* Semrush-Style In-Depth Boxes */
 .box-outcome {
   background: linear-gradient(180deg, #f0fdf4 0%, #ffffff 100%);
-  border: 1px solid #bbf7d0;
-  border-left: 5px solid #22c55e;
+  border: 1px solid #bfe0d1;
+  border-left: 5px solid #1f7a58;
   border-radius: var(--radius-lg);
   padding: 2.5rem;
   margin-bottom: 3rem;
-  box-shadow: 0 4px 20px rgba(34, 197, 94, 0.08);
+  box-shadow: 0 4px 20px rgba(31, 122, 88, 0.08);
 }
 
 .box-outcome h3 {
-  color: #15803d;
+  color: #1f7a58;
   font-size: 1.5rem;
   display: flex;
   align-items: center;
@@ -447,13 +447,13 @@
 }
 
 .box-strategy {
-  background: linear-gradient(180deg, #f5f3ff 0%, #ffffff 100%);
-  border: 1px solid #ddd6fe;
+  background: linear-gradient(180deg, #fafaf9 0%, #ffffff 100%);
+  border: 1px solid #e5e5e5;
   border-left: 5px solid var(--primary-purple);
   border-radius: var(--radius-lg);
   padding: 2.5rem;
   margin-bottom: 3rem;
-  box-shadow: 0 4px 20px rgba(112, 71, 235, 0.08);
+  box-shadow: 0 4px 20px rgba(17, 17, 17, 0.08);
 }
 
 .box-strategy h3 {
@@ -504,7 +504,7 @@
 
 .phase-item {
   background: #ffffff;
-  border: 1px solid #e2e8f0;
+  border: 1px solid #e5e5e5;
   border-radius: var(--radius-md);
   padding: 1.5rem;
 }
@@ -520,7 +520,7 @@
   font-family: var(--font-mono);
   font-size: 0.75rem;
   font-weight: 700;
-  background: rgba(112, 71, 235, 0.1);
+  background: rgba(17, 17, 17, 0.1);
   color: var(--primary-purple);
   padding: 0.25rem 0.65rem;
   border-radius: var(--radius-sm);
@@ -606,13 +606,13 @@
 }
 
 .metric-after {
-  color: #10b981;
+  color: #1f7a58;
   font-weight: 700;
 }
 
 .metric-delta {
-  background: rgba(0, 223, 162, 0.15);
-  color: #047857;
+  background: rgba(31, 122, 88, 0.15);
+  color: #17392c;
   padding: 0.25rem 0.65rem;
   border-radius: var(--radius-full);
   font-weight: 700;
@@ -656,7 +656,7 @@
   position: relative;
   width: 100%;
   height: 240px;
-  background: #f1f5f9;
+  background: #f5f5f4;
   overflow: hidden;
 }
 
@@ -713,7 +713,7 @@
 .lightbox-modal {
   position: fixed;
   inset: 0;
-  background: rgba(15, 17, 23, 0.95);
+  background: rgba(28, 28, 28, 0.95);
   backdrop-filter: blur(8px);
   z-index: 200;
   display: flex;
@@ -806,14 +806,14 @@
 }
 
 .operational-text p {
-  color: #cbd5e1;
+  color: #d4d4d4;
   font-size: 0.95rem;
   line-height: 1.6;
 }
 
 /* ── Pull Quote ── */
 .pull-quote-box {
-  background: linear-gradient(135deg, rgba(112, 71, 235, 0.08), rgba(0, 223, 162, 0.05));
+  background: linear-gradient(135deg, rgba(17, 17, 17, 0.08), rgba(31, 122, 88, 0.05));
   border-left: 4px solid var(--primary-purple);
   border-radius: var(--radius-md);
   padding: 2.25rem;
@@ -993,7 +993,7 @@
 .case-card-thumb {
   aspect-ratio: 16 / 7;
   overflow: hidden;
-  background: #0f1219;
+  background: #1c1c1c;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 .case-card-thumb img {

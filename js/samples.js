@@ -170,7 +170,7 @@
           </button>`
           )
           .join('')
-      : `<div style="grid-column:1/-1;text-align:center;padding:2.5rem;color:#64748b;background:#f8fafc;border:1px dashed #cbd5e1;border-radius:14px;">No matching samples for this filter. Try clearing the search or choosing All Formats.</div>`;
+      : `<div style="grid-column:1/-1;text-align:center;padding:2.5rem;color:#64748b;background:#fafaf9;border:1px dashed #d4d4d4;border-radius:14px;">No matching samples for this filter. Try clearing the search or choosing All Formats.</div>`;
 
     let footerHtml = '';
     if (!isHubPage) {
@@ -406,7 +406,7 @@
     bodyEl.innerHTML = `
       <div class="sv-pdf-bar">
         <span>Viewing unedited PDF preview. If your browser blocks inline PDFs, open it directly in a new tab.</span>
-        <a href="${escapeHtml(pdfHref)}" target="_blank" rel="noopener" style="font-weight:700;color:#5b3df5;">Open PDF in new tab &rarr;</a>
+        <a href="${escapeHtml(pdfHref)}" target="_blank" rel="noopener" style="font-weight:700;color:#111111;">Open PDF in new tab &rarr;</a>
       </div>
       <iframe class="sv-iframe" src="${escapeHtml(pdfHref)}#toolbar=1&view=FitH" title="PDF Preview"></iframe>
     `;
