@@ -35,7 +35,7 @@
 /* --- Semrush Hero Section --- */
 .semrush-hero {
   position: relative;
-  background: linear-gradient(180deg, #fafaf9 0%, #ffffff 100%);
+  background: linear-gradient(180deg, #F9FAFB 0%, #ffffff 100%);
   padding: 8.5rem 0 5rem;
   overflow: hidden;
   text-align: center;
@@ -52,7 +52,7 @@
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  background: #fafaf9;
+  background: #F9FAFB;
   border: 1px solid #e5e5e5;
   color: #111111;
   font-size: 0.82rem;
@@ -164,7 +164,7 @@
 .scanner-progress-bar {
   width: 100%;
   height: 6px;
-  background: #f5f5f4;
+  background: #F3F5F8;
   border-radius: 9999px;
   overflow: hidden;
   margin-bottom: 0.85rem;
@@ -173,7 +173,7 @@
 .scanner-progress-fill {
   height: 100%;
   width: 0%;
-  background: linear-gradient(90deg, #111111, #1f7a58);
+  background: linear-gradient(90deg, #111111, #0D8F5B);
   border-radius: 9999px;
   transition: width 0.4s ease;
 }
@@ -212,7 +212,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border-bottom: 1px solid #f5f5f4;
+  border-bottom: 1px solid #F3F5F8;
   padding-bottom: 1.25rem;
   margin-bottom: 1.5rem;
 }
@@ -236,7 +236,7 @@
 }
 
 .audit-close-btn {
-  background: #fafaf9;
+  background: #F9FAFB;
   border: 1px solid #e5e5e5;
   color: #64748b;
   font-weight: 700;
@@ -267,7 +267,7 @@
 }
 
 .audit-metric-box {
-  background: #fafaf9;
+  background: #F9FAFB;
   border: 1px solid #e5e5e5;
   border-radius: 14px;
   padding: 1rem;
@@ -298,13 +298,13 @@
   border-radius: 9999px;
 }
 
-.status-good { background: #f5f5f4; color: #111111; }
-.status-high { background: #ecf6f1; color: #17392c; }
-.status-growing { background: #fafaf9; color: #111111; }
+.status-good { background: #F3F5F8; color: #111111; }
+.status-high { background: #F1F5FE; color: #17392c; }
+.status-growing { background: #F9FAFB; color: #111111; }
 .status-alert { background: #fff7ed; color: #c2410c; }
 
 .audit-findings-strip {
-  background: #fafaf9;
+  background: #F9FAFB;
   border-left: 4px solid #111111;
   border-radius: 8px;
   padding: 1rem 1.25rem;
@@ -341,7 +341,7 @@
 
 .audit-cta-btn {
   background: #1c1c1c;
-  color: #1f7a58;
+  color: #0D8F5B;
   font-family: var(--font-display);
   font-weight: 800;
   font-size: 0.95rem;
@@ -426,7 +426,7 @@
 }
 
 .semrush-btn-white:hover {
-  background: #fafaf9;
+  background: #F9FAFB;
   transform: translateY(-2px);
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
 }
@@ -451,7 +451,7 @@
 
 .semrush-card-graphic .graphic-sub {
   font-size: 0.75rem;
-  color: #bfe0d1;
+  color: #B6EBD6;
   font-weight: 700;
   margin-top: 0.25rem;
   text-transform: uppercase;
@@ -511,7 +511,7 @@
 .semrush-brand-bar {
   background: #ffffff;
   padding: 3rem 0;
-  border-bottom: 1px solid #f5f5f4;
+  border-bottom: 1px solid #F3F5F8;
 }
 
 .brand-bar-inner {
@@ -627,8 +627,8 @@
 }
 
 .dashboard-tag {
-  background: rgba(31, 122, 88, 0.15);
-  color: #1f7a58;
+  background: rgba(13, 143, 91, 0.15);
+  color: #0D8F5B;
   font-size: 0.75rem;
   font-weight: 700;
   padding: 0.25rem 0.65rem;
@@ -662,7 +662,7 @@
 }
 
 .dash-stat-val.highlight {
-  color: #1f7a58;
+  color: #0D8F5B;
 }
 
 .dashboard-mini-chart {
@@ -686,7 +686,7 @@
 }
 
 .dot-purple { width: 8px; height: 8px; border-radius: 50%; background: #111111; }
-.dot-mint { width: 8px; height: 8px; border-radius: 50%; background: #1f7a58; }
+.dot-mint { width: 8px; height: 8px; border-radius: 50%; background: #0D8F5B; }
 .dot-amber { width: 8px; height: 8px; border-radius: 50%; background: #f59e0b; }
 
 .chart-bars-mock {
@@ -705,7 +705,7 @@
 }
 
 .chart-bar.active {
-  background: linear-gradient(180deg, #1f7a58 0%, #1f7a58 100%);
+  background: linear-gradient(180deg, #0D8F5B 0%, #0D8F5B 100%);
 }
 
 /* --- Semrush "GET SEEN. GET CITED. BE THE ANSWER." Section --- */
@@ -728,8 +728,8 @@
 }
 
 .semrush-cap-card {
-  background: #ecf6f1;
-  border: 1px solid #bfe0d1;
+  background: #F1F5FE;
+  border: 1px solid #B6EBD6;
   border-radius: 18px;
   padding: 2rem;
   display: flex;
@@ -743,13 +743,13 @@
 
 .semrush-cap-card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 16px 36px rgba(31, 122, 88, 0.12);
-  border-color: #1f7a58;
+  box-shadow: 0 16px 36px rgba(13, 143, 91, 0.12);
+  border-color: #0D8F5B;
 }
 
 .semrush-cap-card.tint-purple {
-  background: #fafaf9;
-  border-color: #f5f5f4;
+  background: #F9FAFB;
+  border-color: #F3F5F8;
 }
 .semrush-cap-card.tint-purple:hover {
   box-shadow: 0 16px 36px rgba(17, 17, 17, 0.12);
@@ -757,7 +757,7 @@
 }
 
 .semrush-cap-card.tint-blue {
-  background: #f5f5f4;
+  background: #F3F5F8;
   border-color: #e5e5e5;
 }
 .semrush-cap-card.tint-blue:hover {
@@ -834,14 +834,14 @@
 }
 
 .chart-mock-number.highlight-mint {
-  color: #1f7a58;
+  color: #0D8F5B;
 }
 
 /* --- Semrush STATS AND FACTS Vertical Ladder --- */
 .semrush-stats-section {
   padding: 6.5rem 0;
   background: #ffffff;
-  border-top: 1px solid #f5f5f4;
+  border-top: 1px solid #F3F5F8;
 }
 
 .semrush-stats-grid {
@@ -887,8 +887,8 @@
   width: 14px;
   background: repeating-linear-gradient(
     45deg,
-    #1f7a58,
-    #1f7a58 6px,
+    #0D8F5B,
+    #0D8F5B 6px,
     #111111 6px,
     #111111 12px
   );
@@ -927,7 +927,7 @@
 }
 
 .stat-desc-item.active-desc {
-  border-left-color: #1f7a58;
+  border-left-color: #0D8F5B;
 }
 
 .stat-desc-item h4 {
@@ -1005,7 +1005,7 @@
   align-items: center;
   justify-content: space-between;
   padding: 0.85rem 0;
-  border-bottom: 1px solid #f5f5f4;
+  border-bottom: 1px solid #F3F5F8;
 }
 
 .ai-table-brand {
@@ -1027,7 +1027,7 @@
 .ai-table-bar {
   height: 10px;
   border-radius: 999px;
-  background: linear-gradient(90deg, #1f7a58 0%, #1f7a58 100%);
+  background: linear-gradient(90deg, #0D8F5B 0%, #0D8F5B 100%);
 }
 
 .ai-table-bar.purple {
@@ -1054,7 +1054,7 @@
     90deg,
     transparent,
     transparent 14px,
-    rgba(31, 122, 88, 0.3) 14px,
+    rgba(13, 143, 91, 0.3) 14px,
     rgba(17, 17, 17, 0.3) 16px
   );
   pointer-events: none;
@@ -1091,7 +1091,7 @@
 
 .semrush-review-card:hover {
   transform: translateY(-4px);
-  border-color: #1f7a58;
+  border-color: #0D8F5B;
   box-shadow: 0 18px 40px rgba(0, 0, 0, 0.08);
 }
 
@@ -1105,7 +1105,7 @@
 .trustpilot-star {
   width: 22px;
   height: 22px;
-  background: #1f7a58;
+  background: #0D8F5B;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1124,7 +1124,7 @@
   display: flex;
   justify-content: space-between;
   align-items: flex-end;
-  border-top: 1px solid #f5f5f4;
+  border-top: 1px solid #F3F5F8;
   padding-top: 1.5rem;
 }
 
@@ -1145,7 +1145,7 @@
 .trustpilot-badge-link {
   font-size: 0.8rem;
   font-weight: 700;
-  color: #1f7a58;
+  color: #0D8F5B;
   display: inline-flex;
   align-items: center;
   gap: 0.3rem;
@@ -1154,7 +1154,7 @@
 
 .review-metric-pill {
   background: #f0fdf4;
-  border: 1px solid #bfe0d1;
+  border: 1px solid #B6EBD6;
   border-radius: 10px;
   padding: 0.65rem 1rem;
   text-align: right;
@@ -1245,9 +1245,9 @@
 .marquee-item .brand-sub {
   font-size: 0.72rem;
   font-weight: 700;
-  color: #1f7a58;
-  background: #ecf6f1;
-  border: 1px solid #bfe0d1;
+  color: #0D8F5B;
+  background: #F1F5FE;
+  border: 1px solid #B6EBD6;
   padding: 0.25rem 0.6rem;
   border-radius: 6px;
   letter-spacing: 0.02em;
@@ -1287,7 +1287,7 @@
 
 .stat-desc-item.active-desc {
   opacity: 1 !important;
-  border-left: 3px solid #1f7a58 !important;
+  border-left: 3px solid #0D8F5B !important;
   padding-left: 1.5rem !important;
 }
 
@@ -1314,7 +1314,7 @@
   font-family: var(--font-display);
   font-size: 3.5rem;
   font-weight: 800;
-  color: #1f7a58;
+  color: #0D8F5B;
   line-height: 1;
 }
 
@@ -1358,7 +1358,7 @@
 
 .ai-breakdown-sub {
   font-size: 0.7rem;
-  color: #1f7a58;
+  color: #0D8F5B;
   font-weight: 600;
 }
 
@@ -1412,7 +1412,7 @@
   border-radius: 14px;
   overflow: hidden;
   border: 1px solid #e5e5e5;
-  background: #fafaf9;
+  background: #F9FAFB;
   margin-bottom: 1.25rem;
   box-shadow: 0 4px 12px rgba(28, 28, 28, 0.04);
 }
@@ -1506,7 +1506,7 @@
   font-size: 0.8rem;
   font-weight: 700;
   color: #111111;
-  background: #fafaf9;
+  background: #F9FAFB;
   border: 1px solid #e5e5e5;
   padding: 0.35rem 0.85rem;
   border-radius: 6px;

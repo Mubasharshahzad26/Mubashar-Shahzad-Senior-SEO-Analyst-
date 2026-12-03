@@ -9,6 +9,8 @@
 - [Work samples (57 original client deliverables)](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/work-samples/): unedited PDFs, screenshots and sheets from client projects
 - [CV](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/mubashar-sharif-cv.html)
 
+- [NicheSEO PRO](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/nicheseo-pro/): independent SEO product for store audits, Search Console prioritisation and fixes
+
 ## Case studies
 - [SMK Store](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/case-studies/smk-store/): eCommerce SEO on a 35,000-product WooCommerce store
 - [Michigan Sports Outdoor](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/case-studies/michigan-sports-outdoor/): indexation recovery after a de-indexing event

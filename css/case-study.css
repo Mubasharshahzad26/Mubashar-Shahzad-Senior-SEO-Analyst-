@@ -82,16 +82,16 @@
 }
 
 .filter-pill:hover {
-  border-color: #1f7a58;
+  border-color: #0D8F5B;
   color: #ffffff;
 }
 
 .filter-pill.active {
-  background: #1f7a58;
+  background: #0D8F5B;
   color: #1c1c1c;
   font-weight: 700;
-  border-color: #1f7a58;
-  box-shadow: 0 4px 14px rgba(31, 122, 88, 0.3);
+  border-color: #0D8F5B;
+  box-shadow: 0 4px 14px rgba(13, 143, 91, 0.3);
 }
 
 /* ── Semrush-Style Case Study Cards Grid ── */
@@ -117,7 +117,7 @@
 
 .case-card:hover {
   transform: translateY(-5px);
-  border-color: rgba(31, 122, 88, 0.4) !important;
+  border-color: rgba(13, 143, 91, 0.4) !important;
   box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
 }
 
@@ -141,7 +141,7 @@
   left: 0;
   right: 0;
   height: 2px;
-  background: linear-gradient(90deg, #1f7a58, #1f7a58);
+  background: linear-gradient(90deg, #0D8F5B, #0D8F5B);
   opacity: 0.8;
 }
 
@@ -166,9 +166,9 @@
 }
 
 .card-badge {
-  background: rgba(31, 122, 88, 0.12) !important;
-  color: #1f7a58 !important;
-  border: 1px solid rgba(31, 122, 88, 0.3) !important;
+  background: rgba(13, 143, 91, 0.12) !important;
+  color: #0D8F5B !important;
+  border: 1px solid rgba(13, 143, 91, 0.3) !important;
   font-size: 0.72rem;
   font-weight: 700;
   padding: 0.35rem 0.75rem;
@@ -229,7 +229,7 @@
 }
 
 .case-card:hover .case-card-title {
-  color: #1f7a58 !important;
+  color: #0D8F5B !important;
 }
 
 .case-card-summary {
@@ -246,7 +246,7 @@
   gap: 0.4rem;
   font-size: 0.875rem;
   font-weight: 700;
-  color: #1f7a58 !important;
+  color: #0D8F5B !important;
   margin-top: auto;
   transition: transform 0.2s ease;
 }
@@ -410,16 +410,16 @@
 /* Semrush-Style In-Depth Boxes */
 .box-outcome {
   background: linear-gradient(180deg, #f0fdf4 0%, #ffffff 100%);
-  border: 1px solid #bfe0d1;
-  border-left: 5px solid #1f7a58;
+  border: 1px solid #B6EBD6;
+  border-left: 5px solid #0D8F5B;
   border-radius: var(--radius-lg);
   padding: 2.5rem;
   margin-bottom: 3rem;
-  box-shadow: 0 4px 20px rgba(31, 122, 88, 0.08);
+  box-shadow: 0 4px 20px rgba(13, 143, 91, 0.08);
 }
 
 .box-outcome h3 {
-  color: #1f7a58;
+  color: #0D8F5B;
   font-size: 1.5rem;
   display: flex;
   align-items: center;
@@ -447,7 +447,7 @@
 }
 
 .box-strategy {
-  background: linear-gradient(180deg, #fafaf9 0%, #ffffff 100%);
+  background: linear-gradient(180deg, #F9FAFB 0%, #ffffff 100%);
   border: 1px solid #e5e5e5;
   border-left: 5px solid var(--primary-purple);
   border-radius: var(--radius-lg);
@@ -606,12 +606,12 @@
 }
 
 .metric-after {
-  color: #1f7a58;
+  color: #0D8F5B;
   font-weight: 700;
 }
 
 .metric-delta {
-  background: rgba(31, 122, 88, 0.15);
+  background: rgba(13, 143, 91, 0.15);
   color: #17392c;
   padding: 0.25rem 0.65rem;
   border-radius: var(--radius-full);
@@ -656,7 +656,7 @@
   position: relative;
   width: 100%;
   height: 240px;
-  background: #f5f5f4;
+  background: #F3F5F8;
   overflow: hidden;
 }
 
@@ -813,7 +813,7 @@
 
 /* ── Pull Quote ── */
 .pull-quote-box {
-  background: linear-gradient(135deg, rgba(17, 17, 17, 0.08), rgba(31, 122, 88, 0.05));
+  background: linear-gradient(135deg, rgba(17, 17, 17, 0.08), rgba(13, 143, 91, 0.05));
   border-left: 4px solid var(--primary-purple);
   border-radius: var(--radius-md);
   padding: 2.25rem;

@@ -1,30 +1,30 @@
 /* ==========================================================================
    MUBASHAR SHARIF | SENIOR SEO ANALYST PORTFOLIO
    Design System Inspired by Semrush Enterprise & Mubashar Sharif
-   Typography: Space Grotesk (Display/Headings) + Inter (Body/UI)
+   Typography: Space Grotesk (Display/Headings) + Figtree (Body/UI)
    ========================================================================== */
 
 :root {
   --font-display: 'Plus Jakarta Sans', 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-body: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Plus Jakarta Sans', 'Figtree', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-mono: 'JetBrains Mono', monospace;
 
   /* Color System */
   --bg-dark: #16181d;
   --bg-dark-surface: #1e222b;
   --bg-dark-card: #252a36;
-  --bg-light: #fafaf9;
+  --bg-light: #F9FAFB;
   --bg-light-surface: #ffffff;
-  --bg-subtle: #f5f5f4;
+  --bg-subtle: #F3F5F8;
 
   --primary-purple: #111111;
   --primary-purple-light: #d4d4d4;
   --primary-purple-glow: rgba(17, 17, 17, 0.25);
   
-  --accent-mint: #1f7a58;
-  --accent-emerald: #1f7a58;
-  --accent-emerald-dark: #1f7a58;
-  --accent-cyan: #1f7a58;
+  --accent-mint: #0D8F5B;
+  --accent-emerald: #0D8F5B;
+  --accent-emerald-dark: #0D8F5B;
+  --accent-cyan: #0D8F5B;
 
   --ink-primary: #1c1c1c;
   --ink-secondary: #475569;
@@ -47,7 +47,7 @@
   --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.08);
   --shadow-lg: 0 12px 36px rgba(0, 0, 0, 0.14);
   --shadow-glow: 0 0 40px rgba(17, 17, 17, 0.28);
-  --shadow-mint: 0 0 35px rgba(31, 122, 88, 0.22);
+  --shadow-mint: 0 0 35px rgba(13, 143, 91, 0.22);
 }
 
 /* Base Reset & Smoothing */
@@ -176,7 +176,7 @@ img {
 
 .brand-title {
   font-size: 0.75rem;
-  color: #1f7a58;
+  color: #0D8F5B;
   font-weight: 700;
   letter-spacing: 0.02em;
 }
@@ -263,13 +263,13 @@ img {
 .btn-mint {
   background: var(--accent-mint);
   color: #17392c;
-  box-shadow: 0 4px 18px rgba(31, 122, 88, 0.35);
+  box-shadow: 0 4px 18px rgba(13, 143, 91, 0.35);
 }
 
 .btn-mint:hover {
   transform: translateY(-2px);
-  background: #1f7a58;
-  box-shadow: 0 8px 26px rgba(31, 122, 88, 0.55);
+  background: #0D8F5B;
+  box-shadow: 0 8px 26px rgba(13, 143, 91, 0.55);
 }
 
 .btn-secondary {
@@ -311,12 +311,12 @@ img {
   align-items: center;
   gap: 0.55rem;
   padding: 0.35rem 0.95rem;
-  background: #ecf6f1;
-  border: 1px solid #bfe0d1;
+  background: #F1F5FE;
+  border: 1px solid #B6EBD6;
   border-radius: var(--radius-full);
   font-size: 0.82rem;
   font-weight: 700;
-  color: #1f7a58;
+  color: #0D8F5B;
   letter-spacing: 0.02em;
 }
 
@@ -393,7 +393,7 @@ img {
 
 .hero-title .gradient-text,
 .hero-title .hero-text-accent {
-  background: linear-gradient(135deg, #1c1c1c 20%, #1f7a58 100%);
+  background: linear-gradient(135deg, #1c1c1c 20%, #0D8F5B 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   display: inline-block;
@@ -446,7 +446,7 @@ img {
   gap: 0.5rem;
 }
 .btn-secondary-hero:hover {
-  background: #fafaf9;
+  background: #F9FAFB;
   border-color: #111111;
   color: #000000 !important;
   transform: translateY(-2px);
@@ -478,7 +478,7 @@ img {
 }
 
 .trust-item svg {
-  color: #1f7a58;
+  color: #0D8F5B;
   flex-shrink: 0;
 }
 
@@ -512,7 +512,7 @@ img {
   border: 3px solid #ffffff;
   box-shadow: 0 0 0 1px #e5e5e5, 0 8px 24px rgba(28, 28, 28, 0.12);
   flex-shrink: 0;
-  background: #f5f5f4;
+  background: #F3F5F8;
 }
 
 .profile-photo {
@@ -535,7 +535,7 @@ img {
 
 .profile-tag {
   font-size: 0.85rem;
-  color: #1f7a58;
+  color: #0D8F5B;
   font-weight: 700;
   margin-bottom: 0.35rem;
 }
@@ -558,7 +558,7 @@ img {
 }
 
 .stat-pill {
-  background: #fafaf9;
+  background: #F9FAFB;
   border: 1px solid #e5e5e5;
   border-radius: 12px;
   padding: 0.85rem;
@@ -588,13 +588,13 @@ img {
   align-items: center;
   gap: 0.5rem;
   background: #f0fdf4;
-  border: 1px solid #1f7a58;
+  border: 1px solid #0D8F5B;
   padding: 0.45rem 0.95rem;
   border-radius: 999px;
   font-size: 0.78rem;
   font-weight: 700;
   color: #17392c;
-  box-shadow: 0 4px 12px rgba(31, 122, 88, 0.12);
+  box-shadow: 0 4px 12px rgba(13, 143, 91, 0.12);
 }
 
 .floating-proof-badge .dot {
@@ -860,7 +860,7 @@ img {
   font-size: 0.75rem;
   color: var(--accent-mint);
   font-weight: 600;
-  background: rgba(31, 122, 88, 0.1);
+  background: rgba(13, 143, 91, 0.1);
   padding: 0.2rem 0.6rem;
   border-radius: var(--radius-full);
 }
@@ -1007,7 +1007,7 @@ img {
 
 .timeline-item.current .timeline-marker {
   border-color: var(--accent-mint);
-  box-shadow: 0 0 0 4px rgba(31, 122, 88, 0.25);
+  box-shadow: 0 0 0 4px rgba(13, 143, 91, 0.25);
   background: var(--accent-mint);
 }
 
@@ -1109,12 +1109,12 @@ img {
 }
 
 .icon-mint {
-  background: rgba(31, 122, 88, 0.12);
+  background: rgba(13, 143, 91, 0.12);
   color: var(--accent-emerald-dark);
 }
 
 .icon-cyan {
-  background: rgba(31, 122, 88, 0.1);
+  background: rgba(13, 143, 91, 0.1);
   color: var(--accent-cyan);
 }
 
@@ -1221,8 +1221,8 @@ img {
   top: 1.5rem;
   right: 1.5rem;
   background: rgba(28, 28, 28, 0.9);
-  color: #1f7a58;
-  border: 1px solid rgba(31, 122, 88, 0.4);
+  color: #0D8F5B;
+  border: 1px solid rgba(13, 143, 91, 0.4);
   backdrop-filter: blur(8px);
   padding: 0.3rem 0.65rem;
   border-radius: 999px;
@@ -1357,7 +1357,7 @@ img {
 }
 
 .footer-cta-card {
-  background: linear-gradient(135deg, rgba(17, 17, 17, 0.15), rgba(31, 122, 88, 0.1));
+  background: linear-gradient(135deg, rgba(17, 17, 17, 0.15), rgba(13, 143, 91, 0.1));
   border: 1px solid var(--border-dark-highlight);
   border-radius: var(--radius-xl);
   padding: 3.5rem;
@@ -1578,7 +1578,7 @@ img {
 }
 
 .metric-value.highlight-mint {
-  color: #1f7a58;
+  color: #0D8F5B;
 }
 
 .metric-label {
@@ -1598,7 +1598,7 @@ img {
 }
 
 #case-studies-preview .section-eyebrow {
-  color: #1f7a58;
+  color: #0D8F5B;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -1650,7 +1650,7 @@ img {
 
 .case-card:hover {
   transform: translateY(-5px);
-  border-color: rgba(31, 122, 88, 0.4) !important;
+  border-color: rgba(13, 143, 91, 0.4) !important;
   box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
 }
 
@@ -1675,7 +1675,7 @@ img {
   left: 0;
   right: 0;
   height: 2px;
-  background: linear-gradient(90deg, #1f7a58, #1f7a58);
+  background: linear-gradient(90deg, #0D8F5B, #0D8F5B);
   opacity: 0.8;
 }
 
@@ -1700,9 +1700,9 @@ img {
 }
 
 .card-badge {
-  background: rgba(31, 122, 88, 0.12) !important;
-  color: #1f7a58 !important;
-  border: 1px solid rgba(31, 122, 88, 0.3) !important;
+  background: rgba(13, 143, 91, 0.12) !important;
+  color: #0D8F5B !important;
+  border: 1px solid rgba(13, 143, 91, 0.3) !important;
   font-size: 0.75rem;
   font-weight: 700;
   padding: 0.35rem 0.75rem;
@@ -1768,7 +1768,7 @@ img {
 
 .case-card-link {
   font-size: 0.875rem;
-  color: #1f7a58;
+  color: #0D8F5B;
   font-weight: 700;
   display: inline-flex;
   align-items: center;
@@ -1804,7 +1804,7 @@ img {
 #experience .section-eyebrow,
 #skills .section-eyebrow,
 #credentials .section-eyebrow {
-  color: #1f7a58;
+  color: #0D8F5B;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -1824,7 +1824,7 @@ img {
 }
 
 .highlight-card {
-  background: #fafaf9;
+  background: #F9FAFB;
   border: 1px solid #e5e5e5;
   border-radius: var(--radius-lg);
   padding: 1.75rem;
@@ -1861,13 +1861,13 @@ img {
 }
 
 .timeline-company {
-  color: #1f7a58;
+  color: #0D8F5B;
   font-weight: 700;
   font-size: 0.95rem;
 }
 
 .skill-card {
-  background: #fafaf9;
+  background: #F9FAFB;
   border: 1px solid #e5e5e5;
   border-radius: var(--radius-lg);
   padding: 2rem;
@@ -1876,7 +1876,7 @@ img {
 
 .skill-card:hover {
   transform: translateY(-3px);
-  border-color: #1f7a58;
+  border-color: #0D8F5B;
   box-shadow: 0 10px 25px rgba(0,0,0,0.05);
 }
 
@@ -1909,10 +1909,10 @@ img {
 }
 
 .nav-actions .btn-mint {
-  background: #1f7a58 !important;
+  background: #0D8F5B !important;
   color: #1c1c1c !important;
   font-weight: 700 !important;
-  border: 1px solid #1f7a58 !important;
+  border: 1px solid #0D8F5B !important;
 }
 
 .nav-actions .btn-secondary {
@@ -1934,7 +1934,7 @@ img {
 .related h2{font-size:1.3rem;margin:0 0 .8rem}
 .related ul,.toc ul{list-style:none;padding:0;margin:.5rem 0 0;display:grid;gap:.4rem}
 .related a,.toc a{color:var(--primary-purple);font-weight:600}
-.toc{background:#fafaf9;border:1px solid var(--border-light);border-radius:var(--radius-md);padding:1rem 1.2rem;margin:1.2rem 0}
+.toc{background:#F9FAFB;border:1px solid var(--border-light);border-radius:var(--radius-md);padding:1rem 1.2rem;margin:1.2rem 0}
 
 
 /* Header responsiveness: collapse to the hamburger before the links can overflow */

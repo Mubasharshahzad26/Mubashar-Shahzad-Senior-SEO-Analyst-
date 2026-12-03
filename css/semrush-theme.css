@@ -11,14 +11,14 @@
   --sr-purple: #111111;
   --sr-purple-mid: #d4d4d4;
   --sr-purple-soft: #d4d4d4;
-  --sr-purple-bg: #f5f5f4;
-  --sr-purple-tint: #fafaf9;
+  --sr-purple-bg: #F3F5F8;
+  --sr-purple-tint: #F9FAFB;
   --sr-purple-border: #e5e5e5;
   --sr-purple-glow: rgba(17, 17, 17, 0.16);
-  --sr-mint: #1f7a58;
-  --sr-mint-bright: #1f7a58;
-  --sr-mint-bg: #ecf6f1;
-  --sr-mint-border: #bfe0d1;
+  --sr-mint: #0D8F5B;
+  --sr-mint-bright: #0D8F5B;
+  --sr-mint-bg: #F1F5FE;
+  --sr-mint-border: #B6EBD6;
   --sr-border: #e5e5e5;
   --sr-shadow-sm: 0 4px 14px rgba(28, 28, 28, 0.05);
   --sr-shadow-md: 0 12px 32px rgba(17, 17, 17, 0.08), 0 4px 12px rgba(28, 28, 28, 0.04);
@@ -30,9 +30,9 @@
   --primary-purple: #111111;
   --primary-purple-light: #d4d4d4;
   --primary-purple-glow: rgba(17, 17, 17, 0.2);
-  --accent-mint: #1f7a58;
+  --accent-mint: #0D8F5B;
   --bg-light: #ffffff;
-  --bg-subtle: #fafaf9;
+  --bg-subtle: #F9FAFB;
   --ink-primary: #1c1c1c;
   --ink-secondary: #43495b;
   --ink-tertiary: #646b7d;
@@ -307,9 +307,9 @@ section, header, footer, main {
 .pf-hero {
   position: relative;
   background:
-    radial-gradient(circle at 12% 18%, rgba(31, 122, 88, 0.11) 0%, transparent 42%),
+    radial-gradient(circle at 12% 18%, rgba(32, 78, 207, 0.07) 0%, transparent 42%),
     radial-gradient(circle at 86% 24%, rgba(212, 212, 212, 0.15) 0%, transparent 48%),
-    linear-gradient(180deg, #fafaf9 0%, #ffffff 100%) !important;
+    linear-gradient(180deg, #F9FAFB 0%, #ffffff 100%) !important;
   padding: 6.4rem 0 2.8rem !important;
   overflow: hidden;
 }
@@ -335,7 +335,7 @@ section, header, footer, main {
   height: 260px;
   bottom: -60px;
   left: -40px;
-  background: radial-gradient(circle, rgba(31, 122, 88, 0.11), transparent 70%);
+  background: radial-gradient(circle, rgba(13, 143, 91, 0.11), transparent 70%);
   animation-delay: -5s;
 }
 
@@ -438,7 +438,7 @@ section, header, footer, main {
   width: 100%;
   max-width: 460px;
   margin: 0 auto;
-  background: linear-gradient(155deg, #ecf6f1 0%, #f5f5f4 58%, #fafaf9 100%);
+  background: linear-gradient(155deg, #F1F5FE 0%, #F3F5F8 58%, #F9FAFB 100%);
   border: 1px solid var(--sr-purple-border);
   border-radius: 24px;
   padding: 2rem 1.6rem 1.6rem;
@@ -481,7 +481,7 @@ section, header, footer, main {
   border-radius: 50% !important;
   object-fit: cover;
   object-position: center 15%;
-  background: #fafaf9;
+  background: #F9FAFB;
   border: 4px solid #ffffff !important;
   box-shadow: none !important;
   display: block;
@@ -578,7 +578,7 @@ section, header, footer, main {
   width: 100%;
   height: 5px;
   border-radius: 999px;
-  background: #f5f5f4;
+  background: #F3F5F8;
   overflow: hidden;
   margin-top: 0.25rem;
 }
@@ -629,7 +629,7 @@ section, header, footer, main {
 
 /* ---------- Sharpened Stats Band (Plan #3 — Light Purple + Source + Links) ---------- */
 .pf-kpis {
-  background: linear-gradient(180deg, #f5f5f4 0%, #fafaf9 100%) !important;
+  background: linear-gradient(180deg, #F3F5F8 0%, #F9FAFB 100%) !important;
   border-top: 1px solid var(--sr-purple-border);
   border-bottom: 1px solid var(--sr-purple-border);
   padding: 1.85rem 0 !important;
@@ -727,8 +727,8 @@ section, header, footer, main {
 
 .section-subtle {
   background: var(--sr-purple-tint) !important;
-  border-top: 1px solid #f5f5f4;
-  border-bottom: 1px solid #f5f5f4;
+  border-top: 1px solid #F3F5F8;
+  border-bottom: 1px solid #F3F5F8;
 }
 
 .section-header {
@@ -765,7 +765,7 @@ section, header, footer, main {
 }
 
 .case-card-visual {
-  background: linear-gradient(135deg, #fafaf9 0%, #ecf6f1 100%) !important;
+  background: linear-gradient(135deg, #F9FAFB 0%, #F1F5FE 100%) !important;
   color: var(--sr-ink) !important;
   border-bottom: 1px solid var(--sr-purple-border) !important;
   padding: 1.35rem 1.4rem 1.2rem !important;
@@ -837,7 +837,7 @@ section, header, footer, main {
 
 .case-card-thumb {
   aspect-ratio: 21 / 10 !important;
-  background: linear-gradient(180deg, #fafaf9 0%, #ecf6f1 100%) !important;
+  background: linear-gradient(180deg, #F9FAFB 0%, #F1F5FE 100%) !important;
   border-bottom: 1px solid var(--sr-border) !important;
   padding: 0.7rem;
   display: flex;
@@ -907,12 +907,12 @@ section, header, footer, main {
 
 /* ---------- SEO Autopilot Light-Purple Transformation ---------- */
 #autopilot.section-dark {
-  background: linear-gradient(180deg, #ffffff 0%, #fafaf9 100%) !important;
+  background: linear-gradient(180deg, #ffffff 0%, #F9FAFB 100%) !important;
   color: var(--sr-ink) !important;
 }
 
 .autopilot-card {
-  background: linear-gradient(150deg, #ffffff 0%, #f5f5f4 62%, #ecf6f1 100%) !important;
+  background: linear-gradient(150deg, #ffffff 0%, #F3F5F8 62%, #F1F5FE 100%) !important;
   border: 1.5px solid var(--sr-purple-border) !important;
   border-radius: 24px !important;
   padding: 2.5rem !important;
@@ -1080,7 +1080,7 @@ section, header, footer, main {
 
 .semrush-review-card {
   border: 1.5px solid var(--sr-purple-border) !important;
-  background: linear-gradient(155deg, #ffffff 0%, #fafaf9 100%) !important;
+  background: linear-gradient(155deg, #ffffff 0%, #F9FAFB 100%) !important;
   padding: 2rem !important;
   border-radius: 20px !important;
   box-shadow: var(--sr-shadow-md) !important;
@@ -1156,7 +1156,7 @@ section, header, footer, main {
 }
 
 .rec-avatar.av-mint {
-  background: linear-gradient(135deg, #1f7a58, var(--sr-mint-bright));
+  background: linear-gradient(135deg, #0D8F5B, var(--sr-mint-bright));
   box-shadow: 0 0 0 2px var(--sr-mint-border);
 }
 
@@ -1190,7 +1190,7 @@ section, header, footer, main {
   margin-top: 0.45rem;
   padding: 0.25rem 0.65rem;
   border-radius: 999px;
-  background: #f5f5f4;
+  background: #F3F5F8;
   border: 1px solid #e5e5e5;
   color: #1c1c1c;
   font-size: 0.72rem;
@@ -1240,7 +1240,7 @@ section, header, footer, main {
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  background: linear-gradient(90deg, #fafaf9 0%, #ffffff 100%);
+  background: linear-gradient(90deg, #F9FAFB 0%, #ffffff 100%);
   user-select: none;
 }
 
@@ -1314,14 +1314,14 @@ section, header, footer, main {
 
 /* ---------- Footer (Semrush Light-Purple Gradient Banner + Clean Dark Ink) ---------- */
 .site-footer {
-  background: linear-gradient(180deg, #fafaf9 0%, #f5f5f4 100%) !important;
+  background: linear-gradient(180deg, #F9FAFB 0%, #F3F5F8 100%) !important;
   color: var(--sr-ink) !important;
   border-top: 1px solid var(--sr-purple-border) !important;
   padding: 4rem 0 2.5rem !important;
 }
 
 .footer-cta-card {
-  background: linear-gradient(135deg, #ecf6f1 0%, #f5f5f4 55%, #ffffff 100%) !important;
+  background: linear-gradient(135deg, #F1F5FE 0%, #F3F5F8 55%, #ffffff 100%) !important;
   border: 1.5px solid var(--sr-purple-border) !important;
   border-radius: 24px !important;
   padding: 2.75rem 2rem !important;
@@ -1391,9 +1391,9 @@ section, header, footer, main {
 /* ---------- Subpage Heroes (.hub-hero, .ap-hero, .cs-detail-hero) ---------- */
 .hub-hero {
   background:
-    radial-gradient(circle at 12% 18%, rgba(31, 122, 88, 0.12) 0%, transparent 45%),
+    radial-gradient(circle at 12% 18%, rgba(32, 78, 207, 0.07) 0%, transparent 45%),
     radial-gradient(circle at 86% 24%, rgba(212, 212, 212, 0.16) 0%, transparent 50%),
-    linear-gradient(180deg, #fafaf9 0%, #ffffff 100%) !important;
+    linear-gradient(180deg, #F9FAFB 0%, #ffffff 100%) !important;
   color: var(--sr-ink) !important;
   padding: 7.5rem 0 3.5rem !important;
   border-bottom: 1px solid var(--sr-purple-border);
@@ -1611,7 +1611,7 @@ section, header, footer, main {
 }
 
 .exp-side-card.is-tinted {
-  background: linear-gradient(155deg, #ecf6f1 0%, #f5f5f4 100%);
+  background: linear-gradient(155deg, #F1F5FE 0%, #F3F5F8 100%);
 }
 
 .exp-side-kicker {
@@ -1703,7 +1703,7 @@ section, header, footer, main {
   flex-wrap: wrap;
   gap: 0.45rem;
   padding: 0.85rem 1.1rem;
-  background: linear-gradient(90deg, #f5f5f4 0%, #ecf6f1 100%);
+  background: linear-gradient(90deg, #F3F5F8 0%, #F1F5FE 100%);
   border-bottom: 1px solid var(--sr-purple-border);
 }
 
@@ -1834,7 +1834,7 @@ section, header, footer, main {
 .st-meter {
   height: 5px;
   border-radius: 999px;
-  background: #f5f5f4;
+  background: #F3F5F8;
   overflow: hidden;
   margin-top: 0.15rem;
 }
@@ -2261,9 +2261,9 @@ section, header, footer, main {
 /* Article Detail Pages */
 .art-hero {
   background:
-    radial-gradient(circle at 12% 18%, rgba(31, 122, 88, 0.12) 0%, transparent 45%),
+    radial-gradient(circle at 12% 18%, rgba(32, 78, 207, 0.07) 0%, transparent 45%),
     radial-gradient(circle at 86% 24%, rgba(212, 212, 212, 0.16) 0%, transparent 50%),
-    linear-gradient(180deg, #fafaf9 0%, #ffffff 100%);
+    linear-gradient(180deg, #F9FAFB 0%, #ffffff 100%);
   padding: 7.4rem 0 2.75rem;
   border-bottom: 1px solid var(--sr-purple-border);
 }
@@ -2375,7 +2375,7 @@ section, header, footer, main {
 }
 
 .art-callout {
-  background: linear-gradient(155deg, #fafaf9 0%, #ecf6f1 100%);
+  background: linear-gradient(155deg, #F9FAFB 0%, #F1F5FE 100%);
   border: 1px solid var(--sr-purple-border);
   border-left: 4px solid var(--sr-purple);
   border-radius: 14px;
@@ -2474,7 +2474,7 @@ section, header, footer, main {
 .vs-quote-card {
   max-width: 1020px;
   margin: 0 auto;
-  background: linear-gradient(155deg, #ffffff 0%, #f5f5f4 60%, #ecf6f1 100%);
+  background: linear-gradient(155deg, #ffffff 0%, #F3F5F8 60%, #F1F5FE 100%);
   border: 1.5px solid var(--sr-purple-border);
   border-radius: 24px;
   padding: 2rem 2.25rem;
@@ -2551,9 +2551,9 @@ section, header, footer, main {
 /* ---------- Detailed Case Studies: Light-Purple Unified Theme & Responsive Fix ---------- */
 .cs-detail-hero {
   background:
-    radial-gradient(circle at 12% 18%, rgba(31, 122, 88, 0.12) 0%, transparent 45%),
+    radial-gradient(circle at 12% 18%, rgba(32, 78, 207, 0.07) 0%, transparent 45%),
     radial-gradient(circle at 86% 24%, rgba(212, 212, 212, 0.16) 0%, transparent 50%),
-    linear-gradient(180deg, #fafaf9 0%, #ffffff 100%) !important;
+    linear-gradient(180deg, #F9FAFB 0%, #ffffff 100%) !important;
   color: var(--sr-ink) !important;
   padding: 7.4rem 0 3.25rem !important;
   border-bottom: 1px solid var(--sr-purple-border);
@@ -2629,7 +2629,7 @@ section, header, footer, main {
 /* Switch heavy black detail body cards to crisp Light-Purple Semrush cards */
 .cs-main-col {
   --bx-bg: #ffffff;
-  --bx-inner: #fafaf9;
+  --bx-inner: #F9FAFB;
   --bx-line: #e5e5e5;
   --bx-text: #3d4354;
   --bx-lead: #3d4354;
@@ -2699,7 +2699,7 @@ section, header, footer, main {
 }
 
 .cs-main-col .proof-img-wrap {
-  background: #fafaf9 !important;
+  background: #F9FAFB !important;
 }
 
 .cs-main-col .proof-figure,
@@ -2709,7 +2709,7 @@ section, header, footer, main {
 }
 
 .cs-main-col .operational-banner {
-  background: linear-gradient(155deg, #fafaf9 0%, #ecf6f1 100%) !important;
+  background: linear-gradient(155deg, #F9FAFB 0%, #F1F5FE 100%) !important;
   border: 1.5px solid var(--sr-purple-border) !important;
   color: var(--sr-ink) !important;
 }
@@ -2773,7 +2773,7 @@ section, header, footer, main {
   margin-top: 1.55rem;
   padding: 1.35rem 1.45rem;
   border-radius: 16px;
-  background: linear-gradient(135deg, #fafaf9 0%, #fafaf9 55%, #ecf6f1 100%);
+  background: linear-gradient(135deg, #F9FAFB 0%, #F9FAFB 55%, #F1F5FE 100%);
   border: 1.5px solid var(--sr-purple-border);
   box-shadow: var(--sr-shadow-sm);
 }
@@ -2793,7 +2793,7 @@ section, header, footer, main {
   gap: 0.4rem;
   padding: 0.24rem 0.68rem;
   border-radius: 999px;
-  background: #f5f5f4;
+  background: #F3F5F8;
   color: var(--sr-purple);
   font-size: 0.72rem;
   font-weight: 800;
@@ -2837,7 +2837,7 @@ section, header, footer, main {
 
 .ap-evo-card.is-highlight {
   border-color: rgba(17, 17, 17, 0.38);
-  background: linear-gradient(180deg, #ffffff 0%, #fafaf9 100%);
+  background: linear-gradient(180deg, #ffffff 0%, #F9FAFB 100%);
 }
 
 .ap-evo-step {
@@ -2849,7 +2849,7 @@ section, header, footer, main {
 }
 
 .ap-evo-card.is-highlight .ap-evo-step {
-  color: #1f7a58;
+  color: #0D8F5B;
 }
 
 .ap-evo-card h4 {
@@ -2992,7 +2992,7 @@ section, header, footer, main {
 }
 
 .niche-platform-card {
-  background: #fafaf9;
+  background: #F9FAFB;
   border: 1px solid var(--sr-border);
   border-radius: 14px;
   padding: 1.15rem 1.15rem 1.2rem;

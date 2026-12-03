@@ -60,7 +60,7 @@
 .cs-main-col .phase-badge {
   flex-shrink: 0;
   white-space: nowrap;
-  background: rgba(31, 122, 88, 0.12);
+  background: rgba(13, 143, 91, 0.12);
   color: var(--bx-accent);
 }
 .cs-main-col .phase-item-title { color: #ffffff; }
@@ -96,9 +96,9 @@
 .cs-main-col .matrix-table td.metric-after { color: #ffffff; font-weight: 700; }
 .cs-main-col .metric-delta {
   white-space: nowrap;
-  background: rgba(31, 122, 88, 0.12);
+  background: rgba(13, 143, 91, 0.12);
   color: var(--bx-accent);
-  border: 1px solid rgba(31, 122, 88, 0.25);
+  border: 1px solid rgba(13, 143, 91, 0.25);
 }
 
 /* Proof screenshots (heading sits on the light page, cards are black) */
@@ -115,7 +115,7 @@
 .cs-main-col .proof-card:hover {
   transform: none;
   box-shadow: none;
-  border-color: rgba(31, 122, 88, 0.45);
+  border-color: rgba(13, 143, 91, 0.45);
 }
 /* Show the whole capture instead of cropping it; the full-size view opens on click */
 .cs-main-col .proof-img-wrap {
@@ -224,7 +224,7 @@
   font-weight: 600;
   color: var(--bx-accent);
   text-decoration: none;
-  border-bottom: 1px solid rgba(31, 122, 88, 0.4);
+  border-bottom: 1px solid rgba(13, 143, 91, 0.4);
   cursor: pointer;
 }
 .cs-main-col .proof-link:hover { border-bottom-color: var(--bx-accent); }
