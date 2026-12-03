@@ -47,3 +47,12 @@
 .svc-page{padding-top:112px}
 .svc-proof{margin-top:48px}
 .svc-wrap .faq-list{max-width:none;margin:0}
+
+/* Before/after proof pair */
+.svc-pair-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.svc-pair-grid>div{min-width:0}
+.svc-pair-grid img{display:block;width:100%;height:auto}
+.svc-pair-grid span{display:block;margin-top:8px;font-size:.95rem;color:var(--ink-secondary,#374151)}
+.svc-pair-grid b{font-weight:800;color:#0A7A4D}
+.svc-fig figcaption a{color:var(--tp-blue,#204ECF);font-weight:600}
+@media(max-width:560px){.svc-pair-grid{grid-template-columns:1fr}}
