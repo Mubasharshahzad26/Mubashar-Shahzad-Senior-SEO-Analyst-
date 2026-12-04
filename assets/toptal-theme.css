@@ -226,3 +226,44 @@ main h1{font-size:clamp(32px,4.6vw,52px)}
 .pc-phone svg{width:18px;height:18px;color:var(--tp-green-ink)}
 .pc-icon:hover,.pc-phone:hover{border-color:var(--tp-blue);box-shadow:0 6px 16px rgba(32,78,207,.14);transform:translateY(-1px)}
 .pc-phone:hover{color:var(--tp-blue)}
+
+/* ==========================================================================
+   v4  Bold and confident type scale. One scale for every page.
+   Page title > section title > sub-section title > card title, all Manrope 800.
+   ========================================================================== */
+:root{
+  --tp-text:#1F2937;--text:#1F2937;--ink-secondary:#1F2937;--sr-ink-2:#1F2937;
+  --fs-h1:clamp(38px,5vw,60px);
+  --fs-h2:clamp(30px,3.6vw,44px);
+  --fs-h3:clamp(23px,2.5vw,30px);
+  --fs-card:clamp(20px,1.8vw,23px);
+}
+h1,h2,h3{text-wrap:balance}
+
+/* Page titles */
+body h1,.cs-detail-title,.hub-hero-title{font-size:var(--fs-h1)!important;line-height:1.06!important;letter-spacing:-.04em!important;font-weight:800!important}
+.home .profile h1{font-size:clamp(38px,4.4vw,52px)!important}
+
+/* Section titles */
+body h2{font-size:var(--fs-h2)!important;line-height:1.08!important;letter-spacing:-.035em!important;font-weight:800!important}
+.work h2{font-size:22px!important;letter-spacing:-.02em!important}
+section.related h2{font-size:clamp(26px,2.8vw,32px)!important}
+.svc-wrap h2,.appr h2{font-size:clamp(26px,3vw,36px)!important}
+.art-body h2,.ap-end h2{font-size:clamp(26px,3vw,34px)!important}
+.ap-main h2{font-size:clamp(28px,3.4vw,40px)!important}
+
+/* Sub-section titles: case study body, home sub-blocks, autopilot */
+.box-outcome h3,.box-challenge h3,.box-strategy h3,.matrix-header h3,.takeaways-section h3,
+.home .how h3,.ap-main>section>h3,.ap-main section>h3{font-size:var(--fs-h3)!important;line-height:1.15!important;letter-spacing:-.03em!important;font-weight:800!important}
+.home .exp h3,.home .kpi-t h3,.home .b2 .card h3.big{font-size:clamp(22px,2.2vw,26px)!important;line-height:1.15!important;letter-spacing:-.03em!important}
+
+/* Card and tile titles */
+.home .cgrid>.card h3,.home .cgrid>a.card h3,.case-card-title,.np-card h3,.ap-box h3{font-size:var(--fs-card)!important;line-height:1.22!important;letter-spacing:-.025em!important}
+.home .box h3,.home .svc .card h3,.home .b2 .card h3,.home .wgrid .card h3,.svc-proof h3,.proc-step h3,.ap-answers h3,.ws-body h3,.sv-head-title{font-size:clamp(18px,1.6vw,20px)!important;line-height:1.22!important;letter-spacing:-.02em!important}
+.home .b2 .card h3.big{font-size:clamp(22px,2.2vw,26px)!important}
+
+/* Phones: keep long titles bold but not six lines tall */
+@media(max-width:600px){
+  body h1,.cs-detail-title,.hub-hero-title{font-size:clamp(30px,8.4vw,36px)!important}
+  .home .profile h1{font-size:clamp(34px,9.4vw,40px)!important}
+}
