@@ -49,6 +49,7 @@
     category: 'all',
     query: '',
     showAll: isHubPage,
+    tier: isHubPage ? 'headline' : 'all',
   };
 
   const CATEGORY_LABELS = {
@@ -59,6 +60,7 @@
     reports: 'Reports & Dashboards',
     local: 'Local SEO & GMB',
     offpage: 'Off-Page & Links',
+    ai: 'AI Search & GEO',
   };
 
   const FORMAT_LABELS = {
@@ -70,18 +72,26 @@
     html: 'Sheet HTML',
   };
 
+  function tierPool() {
+    if (state.tier === 'headline' && !state.query.trim()) {
+      return catalog.filter((item) => item.tier === 'headline');
+    }
+    return catalog;
+  }
+
   function countBy(key, val) {
-    if (val === 'all') return catalog.length;
-    return catalog.filter((item) => item[key] === val).length;
+    const pool = tierPool();
+    if (val === 'all') return pool.length;
+    return pool.filter((item) => item[key] === val).length;
   }
 
   function getFilteredItems() {
     const q = state.query.trim().toLowerCase();
-    return catalog.filter((item) => {
+    return tierPool().filter((item) => {
       if (state.format !== 'all' && item.format !== state.format) return false;
       if (state.category !== 'all' && item.category !== state.category) return false;
       if (q) {
-        const hay = `${item.title} ${item.client} ${item.desc} ${item.rawName} ${item.formatLabel}`.toLowerCase();
+        const hay = `${item.title} ${item.client} ${item.desc} ${item.proves || ''} ${item.rawName} ${item.formatLabel}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
@@ -128,6 +138,12 @@
       visible = picked;
     }
 
+    const headlineCount = catalog.filter((item) => item.tier === 'headline').length;
+    const tierPillsHtml = isHubPage
+      ? `<button type="button" class="ws-pill ${state.tier === 'headline' ? 'active' : ''}" data-tier="headline">Headline work (${headlineCount})</button>` +
+        `<button type="button" class="ws-pill ${state.tier === 'all' ? 'active' : ''}" data-tier="all">All ${catalog.length} samples</button>`
+      : '';
+
     const formatPillsHtml = Object.keys(FORMAT_LABELS)
       .map((fmt) => {
         const cnt = countBy('format', fmt);
@@ -159,9 +175,11 @@
               <div class="ws-meta-line">
                 <span class="ws-tag">${escapeHtml(CATEGORY_LABELS[item.category] || item.category)}</span>
                 <span class="ws-client-pill">${escapeHtml(item.client)}</span>
+                ${item.year ? `<span class="ws-year">${escapeHtml(item.year)}</span>` : ''}
               </div>
               <h3>${escapeHtml(item.title)}</h3>
-              <p>${escapeHtml(item.desc)}</p>
+              ${item.proves ? `<p class="ws-proves"><b>Shows:</b> ${escapeHtml(item.proves)}</p>` : ''}
+              <p class="ws-desc">${escapeHtml(item.desc)}</p>
               <div class="ws-raw-name" title="${escapeHtml(item.rawName)}">${escapeHtml(item.rawName)}</div>
               <div class="ws-card-foot">
                 <span class="ws-link">${actionText(item)}</span>
@@ -201,6 +219,7 @@
 
     root.innerHTML = `
       <div class="ws-toolbar">
+        ${isHubPage ? `<div class="ws-filter-row"><span class="ws-filter-label">Show</span>${tierPillsHtml}</div>` : ''}
         <div class="ws-toolbar-top">
           <div class="ws-filter-row">
             <span class="ws-filter-label">Format</span>
@@ -221,6 +240,15 @@
     `;
 
     // Bind events
+    root.querySelectorAll('[data-tier]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.tier = btn.dataset.tier;
+        state.format = 'all';
+        state.category = 'all';
+        renderVault();
+      });
+    });
+
     root.querySelectorAll('[data-fmt]').forEach((btn) => {
       btn.addEventListener('click', () => {
         state.format = btn.dataset.fmt;

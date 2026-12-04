@@ -6,16 +6,19 @@
 - [Portfolio home](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/): overview, recruiter FAQ, experience, skills
 - [How I approach SEO](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/approach/): strategy, audits, technical, local, eCommerce, international, AEO/GEO/LLM SEO
 - [SEO Autopilot](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/seo-autopilot/): what it is, run log, limits and guardrails
-- [Work samples (57 original client deliverables)](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/work-samples/): unedited PDFs, screenshots and sheets from client projects
+- [Work samples (30 curated original client deliverables)](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/work-samples/): unedited PDFs, screenshots and sheets from client projects
 - [CV](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/mubashar-sharif-cv.html)
 
 - [NicheSEO PRO](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/nicheseo-pro/): independent SEO product for store audits, Search Console prioritisation and fixes
 
 ## Case studies
 - [SMK Store](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/case-studies/smk-store/): eCommerce SEO on a 35,000-product WooCommerce store
+- [Chicago Knife Works](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/case-studies/chicago-knife-works/): SEO lead on a US knife store, 115K clicks and 2.37M impressions in three months to 15 Jun 2026 (Search Console)
 - [Michigan Sports Outdoor](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/case-studies/michigan-sports-outdoor/): indexation recovery after a de-indexing event
 - [Remit Choice](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/case-studies/remit-choice/): international SEO for a UK remittance brand
 - [Mammoth Roofing](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/case-studies/mammoth-roofing/): local SEO across four Texas locations
+- [Dolls Cleaning snapshot](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/snapshots/dolls-cleaning/): local SEO for a Michigan cleaning company, clicks 192 to 264 in a month
+- [HVAC Services Team snapshot](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/snapshots/hvac-services-team/): early-stage local SEO, AI Overview citation and page-one ranking
 
 ## Contact
 - LinkedIn: https://www.linkedin.com/in/mubashar-sharif-senior-seo-analyst/

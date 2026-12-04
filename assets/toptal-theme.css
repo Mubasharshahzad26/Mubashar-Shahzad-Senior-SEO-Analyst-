@@ -215,3 +215,14 @@ main h1{font-size:clamp(32px,4.6vw,52px)}
 @media(max-width:520px){.ap-wide img{object-position:top left}}
 @media(max-width:380px){.about-facts{grid-template-columns:1fr}}
 @media(max-width:960px) and (min-width:521px){.ap-wide img{height:auto;aspect-ratio:21/9;object-position:center top}}
+
+/* Hero contact row: LinkedIn, Gmail, tap-to-dial phone */
+.pcontact{list-style:none;margin:-6px 0 22px;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.pcontact li{margin:0}
+.pc-icon,.pc-phone{display:inline-flex;align-items:center;justify-content:center;height:40px;border:1px solid var(--tp-line);border-radius:999px;background:#fff;text-decoration:none;transition:border-color .15s,box-shadow .15s,transform .15s}
+.pc-icon{width:40px;color:#0A66C2}
+.pc-icon svg{width:20px;height:20px}
+.pc-phone{gap:8px;padding:0 16px 0 13px;color:var(--tp-head);font-size:14px;font-weight:600;white-space:nowrap}
+.pc-phone svg{width:18px;height:18px;color:var(--tp-green-ink)}
+.pc-icon:hover,.pc-phone:hover{border-color:var(--tp-blue);box-shadow:0 6px 16px rgba(32,78,207,.14);transform:translateY(-1px)}
+.pc-phone:hover{color:var(--tp-blue)}
