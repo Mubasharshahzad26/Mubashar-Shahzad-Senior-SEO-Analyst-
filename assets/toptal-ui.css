@@ -96,3 +96,42 @@
 .ap-end p{color:#D5DEEC}
 .ap-panel .ap-peak,.ap-panel .ap-peak strong{color:#D5DEEC}
 .ap-panel .ap-peak strong{color:#fff}
+
+
+/* Header nav: keep links on one line now that Blog is in the menu */
+.pf-nav a,.nav a{white-space:nowrap}
+.pf-nav{gap:18px}
+.pf-btn{white-space:nowrap}
+@media(max-width:1180px){.pf-nav,.nav{gap:13px;font-size:13.5px}}
+@media(max-width:1100px){.pf-nav,.nav{gap:10px;font-size:13px}}
+
+/* ===== Home: navy bands for "How I think about SEO" and "Systems I built" (same navy as blog hero) ===== */
+.home #how-i-think,.home #built{background:#0B1B54;color:#DCE5FF;border-bottom:0}
+.home #how-i-think .eyebrow,.home #built .eyebrow{color:#9FB4F5}
+.home #how-i-think h2,.home #built h2,.home #how-i-think h3,.home #built h3,.home #how-i-think .kpi-t h3{color:#fff}
+.home #how-i-think .sub,.home #built .sub{color:#C3D0F5}
+.home #how-i-think .box,.home #built .card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.16);box-shadow:none}
+.home #how-i-think .box p,.home #built .card p{color:#DCE5FF}
+.home #how-i-think .box .ev,.home #built .card .cap{color:#A9B8E8;border-top-color:rgba(255,255,255,.16)}
+.home #how-i-think a,.home #built a{color:#9BE7C4}
+.home #how-i-think .box a.go,.home #built .b2 .links a{color:#9BE7C4;font-weight:600}
+.home #how-i-think a:hover,.home #built a:hover{color:#fff}
+.home #how-i-think a:focus-visible,.home #built a:focus-visible,.home #how-i-think .ax-chips a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+/* KPI table */
+.home #how-i-think table.tbl{border-top:2px solid #00CC83;color:#E6ECFF}
+.home #how-i-think .tbl th{color:#A9B8E8;background:none;border-bottom:1px solid rgba(255,255,255,.2)}
+.home #how-i-think .tbl td{color:#E6ECFF;border-top-color:rgba(255,255,255,.14)}
+.home #how-i-think .kpi-t .tbl td:first-child{color:#fff}
+.home #how-i-think .kpi-t .tbl td.mv b,.home #how-i-think .tbl .res b{color:#5EEAA8}
+.home #how-i-think .xnote{color:#A9B8E8}
+/* chip box */
+.home #how-i-think .ax-chipbox{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16)}
+.home #how-i-think .ax-chipbox p{color:#DCE5FF}
+.home #how-i-think .ax-chips a{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.28);color:#fff}
+.home #how-i-think .ax-chips a:hover{background:#fff;color:#0B1B54;border-color:#fff}
+/* Built cards */
+.home #built .card .shot{background:rgba(255,255,255,.06);border-bottom-color:rgba(255,255,255,.16)}
+.home #built .card .meta,.home #built .card .meta span,.home #built .card .meta span.t{color:#A9B8E8}
+.home #built .card .res{background:none;border-top:1px solid rgba(255,255,255,.16);color:#C3D0F5}
+.home #built .card .res b,.home #built .b2 .res b{color:#5EEAA8}
+.home #how-i-think .box .ev,.home #how-i-think .t3 .box .ev{background:rgba(255,255,255,.08);color:#C3D0F5;border:0;border-left:3px solid #00CC83;border-radius:0 6px 6px 0}

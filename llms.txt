@@ -17,6 +17,14 @@
 
 - [NicheSEO PRO](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/nicheseo-pro/): independent SEO product for store audits, Search Console prioritisation and fixes
 
+## Blog
+- [SEO blog](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/blog/): articles from live eCommerce, technical, local and AI-search projects, with category pages
+- [Google algorithm updates 2026](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/blog/google-algorithm-updates/): confirmed core, spam and Discover update dates from Google's Search Status Dashboard, December 2026 core update status, and how to check a traffic change
+- [eCommerce indexation at scale](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/blog/ecommerce-indexation-scale-playbook/): thin product pages and indexation on 35,000-product WooCommerce stores
+- [Multi-location local SEO](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/blog/local-seo-multi-location-gbp-playbook/): Google Business Profile and directory clean-up across four Texas locations
+- [GEO, AEO and AI Overviews](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/blog/ai-search-geo-aeo-citations-guide/): earning AI citations next to #1 rankings
+- [Technical SEO audit to CEO sign-off](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/blog/technical-seo-audit-to-ceo-signoff/): developer-ready tickets and honest reporting
+
 ## Hire by country
 - [SEO expert for USA, UK, UAE and Pakistan](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/seo-expert/): market pages, hours conversions and the proof behind each
 - [USA](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/seo-expert/usa/): remote on US hours; SMK Store, Chicago Knife Works, Michigan Sports Outdoor, Mammoth Roofing
