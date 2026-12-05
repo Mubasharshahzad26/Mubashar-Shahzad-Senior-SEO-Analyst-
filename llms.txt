@@ -1,15 +1,32 @@
 # Mubashar Sharif
 
-> SEO Team Lead based in Daska, Punjab, Pakistan. 4+ years (since 2022) in eCommerce, technical, local, international and AI-search SEO for clients in the USA, UK, UAE and Pakistan. Led SEO teams of 4 to 8. Built SEO Autopilot, a tool that rewrites thin WooCommerce product pages. Every case study names its data source and date window, and states what it cannot prove.
+> SEO Team Lead based in Daska, Punjab, Pakistan, with on-site work in Gujranwala and Lahore. 4+ years (since 2022) in eCommerce, technical, local, international and AI-search SEO for clients in the USA, UK, UAE and Pakistan. Led SEO teams of 4 to 8. Built SEO Autopilot, a tool that rewrites thin WooCommerce product pages. Every case study names its data source and date window, and states what it cannot prove.
 
 ## Core pages
+- [AI SEO guide](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/ai-seo/): GEO, AEO and LLM SEO defined, with checks, proof and limits
 - [Portfolio home](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/): overview, recruiter FAQ, experience, skills
 - [How I approach SEO](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/approach/): strategy, audits, technical, local, eCommerce, international, AEO/GEO/LLM SEO
+- [AI SEO checklist](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/ai-seo-checklist/): 19 checks for crawl, answer-ready content, entities and measurement
 - [SEO Autopilot](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/seo-autopilot/): what it is, run log, limits and guardrails
+- [How I build an SEO strategy](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/seo-strategy/): the order of work, projects in the past and recent past, and measured impact; links to one page per discipline
+- [Keyword strategy](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/seo-strategy/keyword-strategy/), [Technical SEO](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/seo-strategy/technical-seo/), [On-page SEO](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/seo-strategy/on-page-seo/), [eCommerce SEO](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/seo-strategy/ecommerce-seo/), [Local SEO](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/seo-strategy/local-seo/), [AI visibility](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/seo-strategy/ai-visibility/), [International SEO](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/seo-strategy/international-seo/)
+- [NicheSEO PRO vision](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/nicheseo-pro/vision/): where the product is heading: think, plan, propose, approve, resolve, update
 - [Work samples (30 curated original client deliverables)](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/work-samples/): unedited PDFs, screenshots and sheets from client projects
-- [CV](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/mubashar-sharif-cv.html)
+- [Short CV](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/cv/): 2-page web CV with ATS CV (PDF, Word) downloads
+- [Detailed CV](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/mubashar-sharif-cv.html): full role-by-role web CV with extended CV (PDF, Word) downloads
 
 - [NicheSEO PRO](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/nicheseo-pro/): independent SEO product for store audits, Search Console prioritisation and fixes
+
+## Hire by country
+- [SEO expert for USA, UK, UAE and Pakistan](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/seo-expert/): market pages, hours conversions and the proof behind each
+- [USA](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/seo-expert/usa/): remote on US hours; SMK Store, Chicago Knife Works, Michigan Sports Outdoor, Mammoth Roofing
+- [UK](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/seo-expert/uk/): remote on UK hours; Remit Choice, a UK remittance brand, and AAA Mobile Tyres in Manchester
+- [UAE](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/seo-expert/uae/): remote on UAE hours; two UAE-based websites, Centaurus Academy and Athemic, led at Time Technologies
+- [Pakistan](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/seo-expert/pakistan/): on-site in Gujranwala and Lahore, or remote
+- [Lahore](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/seo-expert/pakistan/lahore/): on-site team lead at Time Technologies, Jan to Apr 2026; available on-site or hybrid
+- [Texas](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/seo-expert/usa/texas/): local SEO proof from four Mammoth Roofing locations
+- [Michigan](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/seo-expert/usa/michigan/): WooCommerce indexation recovery and Dolls Cleaning location pages
+- [Gujranwala](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/seo-expert/pakistan/gujranwala/): 3+ years working in Gujranwala, available on-site there (home base is Daska)
 
 ## Case studies
 - [SMK Store](https://mubasharshahzad26.github.io/Mubashar-Shahzad-Senior-SEO-Analyst-/case-studies/smk-store/): eCommerce SEO on a 35,000-product WooCommerce store
