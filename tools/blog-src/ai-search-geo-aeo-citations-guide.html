@@ -1,0 +1,108 @@
+<div class="art-tldr">
+<b>Short answer</b>
+<p>GEO, AEO and LLM SEO are not three services. They are one set of page-level habits: one clear entity per page, a direct answer in the opening lines, comparison data in real HTML tables, and server-rendered content that crawlers can read without running JavaScript. Google has said there is no special markup for AI features, so strong fundamentals plus clean structure are what earn citations.</p>
+</div>
+
+<h2 id="unified-model">1. One Unified Workstream Instead of Three Buzzwords</h2>
+<p>Every few months a new acronym arrives and agencies sell it as a separate package. After working across <a href="../../approach/index.html#ai-search">fintech, eCommerce and service-business sites</a>, I treat the three most common ones as a single workstream with three angles:</p>
+<ul>
+<li><strong>AEO (Answer Engine Optimization):</strong> put a concrete, factual direct answer in the opening two lines, followed by comparison tables and concise FAQs.</li>
+<li><strong>GEO (Generative Engine Optimization):</strong> structure claims, specs, fees and entity relationships clearly enough that Google AI Overviews, Gemini and ChatGPT Search can cite your brand without guessing.</li>
+<li><strong>LLM SEO:</strong> keep clean HTML source rendering (never hidden behind client-side hydration delays), clear semantic headings, and a tidy <code>llms.txt</code> crawler guide as a low-cost extra.</li>
+</ul>
+<p>It helps to be honest about what is known. Google's own guidance for AI features in Search says the same things that apply to classic SEO still apply: the page must be indexed, eligible to be shown with a snippet, and genuinely useful. There is no extra tag that switches AI citation on. What I can control is how easy I make it for a system to find the answer, understand which entity it belongs to, and trust it.</p>
+
+<h2 id="how-citations-happen">2. How AI Systems Pick What to Cite</h2>
+<p>I do not have a window into any model's internals, so I treat this as observed behaviour rather than a formula. Across the pages I have worked on, cited sources tend to share four traits:</p>
+<ul>
+<li><strong>They answer the question near the top.</strong> A two-sentence definition or a clear figure is easy to lift. A page that makes the reader scroll through a story first is not.</li>
+<li><strong>They are specific.</strong> Fees, dates, units, model numbers and named entities beat vague claims such as "competitive rates".</li>
+<li><strong>They already rank or are otherwise trusted.</strong> AI Overviews draw heavily on pages that perform in normal search, which is why I never separate this work from core SEO.</li>
+<li><strong>They are consistent.</strong> The brand name, address, pricing and product facts agree across the site, the schema and the third-party profiles.</li>
+</ul>
+<p>Google has also described its AI search experiences as able to run several related searches around one question. In practice that means a page can be pulled in for a sub-question it answers well even when it is not the top result for the head term, which is a good reason to give each sub-question its own clear heading.</p>
+
+<h2 id="remit-proof">3. Corridor Architecture That Beat Wise &amp; Xoom and Earned AI Overview Citations</h2>
+<p>At <a href="../../case-studies/remit-choice/index.html">Remit Choice</a> (UK fintech), competing globally required moving away from generic pages and zero-volume keywords. We rebuilt the architecture around dedicated country-to-country corridor URLs (one intent per corridor page), consolidated overlapping copy, fixed heading hierarchy and canonicals, and put clear fee and exchange-rate answers up front.</p>
+<p>The result: <strong>#1 on Google above Wise and Xoom</strong> on a key UK-to-Pakistan corridor query, <strong>113K Search Console clicks and 5.76M impressions in FY 2024</strong> (up from 36K clicks in Sep–Dec 2023), and a direct citation inside a <strong>Google AI Overview</strong> for money transfers to Ghana. Later third-party Semrush AI counts were measured after I left in Jan 2026, so I exclude them here.</p>
+<p>The lesson I took from it is that a corridor page succeeded for the same reason a good FAQ answer does. It had one job, one entity pair (sender country, receiving country), and the numbers a person actually needs, stated plainly.</p>
+
+<h2 id="page-anatomy">4. The Anatomy of an Answer-First Page</h2>
+<div class="art-table-wrap">
+<table class="art-table">
+<thead><tr><th>Block</th><th>What goes in it</th><th>Why it helps</th></tr></thead>
+<tbody>
+<tr><td><strong>H1 + answer block</strong></td><td>One H1 naming the entity or question, then a 40–60 word direct answer</td><td>Gives people and AI systems a quotable summary without scrolling</td></tr>
+<tr><td><strong>Specs or comparison table</strong></td><td>Real HTML table with units, dates and sources</td><td>Easy to parse, easy to compare, easy to cite correctly</td></tr>
+<tr><td><strong>Question-style H2s</strong></td><td>Headings that match how people phrase the follow-up question</td><td>Each section can stand alone as an answer</td></tr>
+<tr><td><strong>FAQ section</strong></td><td>Three to six real questions with short, factual answers</td><td>Covers long-tail phrasing and supports FAQ markup</td></tr>
+<tr><td><strong>Author and date</strong></td><td>Named author, role, last-updated date, sources</td><td>Visible trust signals that match the structured data</td></tr>
+</tbody>
+</table>
+</div>
+<p>One discipline I enforce: each paragraph carries one claim. When a paragraph packs three facts and two opinions together, a model has to guess which one to quote, and it may quote the wrong one.</p>
+
+<h2 id="entities-schema">5. Entity Clarity and Structured Data</h2>
+<p>Structured data does not guarantee a citation, but it removes ambiguity, which is the real value. For most sites I ship the following, always matching what is visible on the page:</p>
+<ul>
+<li><strong>Organization or Person</strong> with a stable <code>@id</code>, logo or image, and <code>sameAs</code> links to the official LinkedIn, GitHub or other profiles.</li>
+<li><strong>Article or BlogPosting</strong> with the author, <code>datePublished</code> and <code>dateModified</code> referencing the same entity.</li>
+<li><strong>Product and Offer</strong> on commercial pages, with real price and availability.</li>
+<li><strong>BreadcrumbList</strong> so the hierarchy is explicit.</li>
+<li><strong>FAQPage</strong> where a page really has a visible FAQ.</li>
+</ul>
+<p>A nuance worth knowing: since 2023, Google shows FAQ rich results only for a limited set of authoritative sites, so on most domains FAQ markup will not produce the expandable snippet. I still include it. It costs little, it keeps question and answer pairs machine-readable, and other systems can use them. I just do not sell it to a client as a ranking lever.</p>
+
+<h2 id="rendering">6. Rendering, Crawl Access and Robots Rules</h2>
+<div class="art-callout">
+<strong>Critical technical lesson from AdsCarry:</strong> AI crawlers and many LLM bots do not execute heavy JavaScript reliably. Migrating key commercial sites from client-side rendering (CSR) to server-side rendering (SSR) fixed untitled SERPs, dropped mobile LCP from <strong>16.8s to 3.5s</strong>, and shipped a clean <code>llms.txt</code> at the domain root. Read how we structure those <a href="../technical-seo-audit-to-ceo-signoff/index.html">engineering handoff tickets</a> and apply semantic HTML at catalog scale in our <a href="../ecommerce-indexation-scale-playbook/index.html">35K-SKU eCommerce playbook</a>.
+</div>
+<p>The quickest test I know: open the page, view source, and search for your H1, your answer block and your FAQ text. If they are not in the raw HTML, you are asking every crawler to render JavaScript to see your content, and some will not.</p>
+<p>Robots rules deserve a deliberate decision rather than a copy-paste. The major AI companies run separate user agents for different purposes, for example one for search and citation and another for model training. Blocking the training crawler is a business choice. Blocking the search crawler removes you from the answers that cite sources. Decide each one on purpose, write the reasoning down, and review it twice a year.</p>
+
+<h2 id="llms-txt">7. What I Think About llms.txt</h2>
+<p>The <code>llms.txt</code> file is a proposed convention: a short Markdown file at your domain root that lists your key pages for language models. No major search engine has confirmed that it uses the file as a ranking or citation signal, and I do not tell clients it will lift visibility. I publish one anyway because it takes an hour, it forces me to decide which ten pages best describe the business, and it is harmless. Treat it as a tidy summary for tools that do read it, never as a substitute for crawlable pages.</p>
+
+<h2 id="measure">8. Measuring AI Visibility Without Fooling Yourself</h2>
+<p>This is the part of the discipline that is still immature, so I keep the claims small:</p>
+<ul>
+<li><strong>Search Console:</strong> clicks and impressions from AI Overviews are counted inside the normal Web search type, so they cannot be isolated cleanly. I watch query groups where an AI answer is known to appear.</li>
+<li><strong>Prompt sampling:</strong> a fixed list of 20–30 real customer questions, checked monthly in the same tools, logged with the date and whether the brand was cited.</li>
+<li><strong>Referral traffic:</strong> GA4 sessions from AI assistants, with the caveat that many visits arrive without a referrer.</li>
+<li><strong>SERP feature ownership:</strong> who owns featured snippets and People Also Ask on non-brand queries, tracked alongside conversions.</li>
+</ul>
+<p>Small samples are noisy and AI answers change between runs. I report direction and examples, and I name the date. A single screenshot is an anecdote, not a trend.</p>
+
+<h2 id="rewrite-example">9. Turning an Existing Page Into an Answer-First Page</h2>
+<p>You rarely start from a blank page. Most of the work is upgrading pages that already rank. My routine for one commercial page takes about an hour:</p>
+<ol>
+<li><strong>Find the real question.</strong> Pull the top queries from Search Console and the People Also Ask boxes for the page, and write the single question the page should answer in one sentence.</li>
+<li><strong>Write the answer block.</strong> Forty to sixty words, with the entity named, the key number or fact included and no marketing adjectives. Place it directly under the H1.</li>
+<li><strong>Move the proof into a table.</strong> Fees, specs, timelines or comparisons become a real HTML table with units and a date. If the numbers can change, say when they were checked.</li>
+<li><strong>Split long sections by question.</strong> Each H2 becomes a question or a clear noun phrase, and the first sentence under it answers it.</li>
+<li><strong>Add the visible trust layer.</strong> Author name, role, last-updated date and one or two primary sources.</li>
+<li><strong>Match the schema.</strong> Update the JSON-LD so it mirrors what is now on the page, and test it in a validator.</li>
+<li><strong>Request reindexing and log the date.</strong> Then leave it alone for a full measurement window before judging.</li>
+</ol>
+<p>I like this routine because it improves the page for humans first. A reader who lands on a clear answer, a tidy table and a named author is better served even if no AI system ever quotes the page.</p>
+<div class="art-callout">
+<strong>My test for any AEO edit:</strong> if I removed the word "AI" from the brief, would the change still make the page better for a person in a hurry? If the answer is no, the edit is probably decoration.
+</div>
+
+<h2 id="checklist-2026">10. Five Practical Checks for Any Commercial Page in 2026</h2>
+<ol>
+<li>Does the raw HTML (with JavaScript disabled) contain your full H1, answer block, specs table and FAQ?</li>
+<li>Can an LLM extract one unambiguous claim per paragraph with real numbers, units and dates?</li>
+<li>Is every comparison presented in clean semantic HTML <code>&lt;table&gt;</code> markup rather than buried inside PNG screenshots?</li>
+<li>Does your site ship valid Product, Organization and FAQ JSON-LD that matches the visible content?</li>
+<li>Are you tracking non-brand SERP feature ownership alongside conversions rather than vanity impression spikes?</li>
+</ol>
+
+<h2 id="mistakes">11. Common Mistakes I Would Avoid</h2>
+<ul>
+<li><strong>Writing for the model instead of the reader.</strong> Pages stuffed with synthetic Q&amp;A read badly and rarely win either audience.</li>
+<li><strong>Adding schema that contradicts the page.</strong> Markup must describe what is visible, or it becomes a liability.</li>
+<li><strong>Chasing prompt screenshots.</strong> One lucky citation is not a strategy. Build the page set, then measure it consistently.</li>
+<li><strong>Splitting the work across three teams.</strong> One owner and one checklist keeps the headings, schema and rendering aligned.</li>
+</ul>
+<p class="ctx-rel"><strong>Related SEO expert pages:</strong> <a href="../../seo-expert/usa/">SEO expert for USA businesses</a> · <a href="../../seo-expert/uk/">SEO expert for UK businesses</a> · <a href="../../seo-expert/pakistan/">SEO expert in Pakistan</a></p>

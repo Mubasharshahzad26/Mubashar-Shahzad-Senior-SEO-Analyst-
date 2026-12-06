@@ -1,0 +1,137 @@
+/* Toptal UI layer v1: loaded last on every page with the shared header.
+   1) rail contrast fix  2) mobile menu  3) hero treatment + author card  4) small-screen polish */
+
+/* 1. Navy rail card: links were inheriting dark ink on navy */
+.ax-rc.hl{background:var(--tp-navy);border-color:var(--tp-navy)}
+.ax-rc.hl li{border-top-color:rgba(255,255,255,.18)}
+.ax-rc.hl li a{color:#fff}
+.ax-rc.hl li a:hover,.ax-rc.hl li a:focus-visible{color:#6FF0C0}
+.ax-rc.hl li a[aria-current="page"]{color:#6FF0C0}
+.ax-rc.hl p{color:#D5DEEC}
+
+/* 2. Mobile menu */
+.nav-toggle{display:none;flex:none;width:42px;height:40px;align-items:center;justify-content:center;border:1px solid var(--tp-line);border-radius:8px;background:#fff;color:var(--tp-head);cursor:pointer;padding:0}
+.nav-toggle svg{width:22px;height:22px}
+.nav-toggle .x{display:none}
+.nav-toggle[aria-expanded="true"] .x{display:block}
+.nav-toggle[aria-expanded="true"] .b{display:none}
+.mnav{position:absolute;left:0;right:0;top:100%;z-index:70;background:#fff;border-bottom:1px solid var(--tp-line);box-shadow:0 18px 30px rgba(11,18,32,.14);max-height:calc(100vh - 72px);max-height:calc(100dvh - 72px);overflow-y:auto;padding:6px 24px 22px}
+.mnav[hidden]{display:none}
+.mnav a{display:block;padding:13px 0;border-bottom:1px solid var(--tp-line);font:700 16px/1.3 var(--font-display);color:var(--tp-head);text-decoration:none}
+.mnav a:hover,.mnav a:focus-visible{color:var(--tp-blue)}
+.mnav .mg{display:block;margin:14px 0 0;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--tp-muted)}
+.mnav .ms{padding:10px 0 10px 14px;font:600 15px/1.3 var(--font-body);color:var(--tp-text)}
+.mnav .mcta{margin-top:16px;border:0;border-radius:6px;background:var(--tp-green);color:#052E22;text-align:center;font:700 16px/1 var(--font-body);padding:15px 0}
+.mnav .mcta:hover{background:#00B874;color:#052E22}
+@media(max-width:1000px){
+  .nav-toggle{display:inline-flex}
+  .nav-cta{margin-left:auto}
+  .pf-top .pf-wrap,.top .wrap{gap:10px}
+}
+@media(max-width:400px){
+  .brand small,.pf-brand small{display:none}
+  .pf-btn,.top .btn{padding-left:12px;padding-right:12px}
+}
+@media(min-width:1001px){.mnav,.nav-toggle{display:none!important}}
+
+/* 3. Hero treatment shared by every inner page */
+.ax-hero,.hub-hero,.art-hero,.cs-detail-hero,.ap-hero,.np-hero{background:linear-gradient(180deg,#F1F5FE 0%,#fff 100%)!important;border-bottom:1px solid var(--tp-line)}
+.hub-hero-title span,.cs-detail-title span{color:var(--tp-blue)!important}
+.ax-crumb a,.cs-breadcrumb a,.art-crumb a,.ap-crumb a,.svc-crumbs a,.crumbs a{color:var(--tp-blue);font-weight:600}
+.ax-stat b{color:var(--tp-green-ink);font-family:var(--font-display);font-weight:800}
+.ax-stat,.ax-short{border-radius:10px}
+.ax-short{border-left:3px solid var(--tp-green)}
+.svc-wrap>h1{margin-top:6px}
+
+/* Author card: compact chip by default */
+.by-card{display:flex;align-items:center;gap:14px;margin:22px 0 0;padding:12px 14px;max-width:540px;background:#fff;border:1px solid var(--tp-line);border-left:3px solid var(--tp-green);border-radius:0 10px 10px 0;box-shadow:0 1px 2px rgba(11,18,32,.04)}
+.by-photo{flex:none;width:68px;height:68px;overflow:hidden;background:#EEF1F6;clip-path:polygon(0 0,100% 0,100% 100%,18px 100%,0 calc(100% - 18px))}
+.by-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 14%}
+.by-meta{min-width:0;flex:1}
+.by-meta b{display:block;font:800 17px/1.2 var(--font-display);letter-spacing:-.02em;color:var(--tp-head)}
+.by-meta span{display:block;margin-top:2px;font-size:13px;line-height:1.35;color:var(--tp-muted)}
+.by-avail{display:flex;align-items:center;gap:7px;margin:5px 0 0;font-size:13px;color:var(--tp-text)}
+.by-avail i{flex:none;width:8px;height:8px;border-radius:50%;background:var(--tp-green);box-shadow:0 0 0 3px rgba(0,204,131,.22)}
+.by-avail b{display:inline;font:700 13px var(--font-body);letter-spacing:0;color:var(--tp-green-ink)}
+.by-card .hire-btn{flex:none}
+@media(max-width:480px){
+  .by-card{flex-wrap:wrap}
+  .by-meta{flex-basis:calc(100% - 90px)}
+  .by-card .hire-btn{width:100%;height:40px}
+}
+
+/* Wide screens: Toptal photo frame on the right of the hero */
+@media(min-width:1100px){
+  .has-by{position:relative}
+  .has-by>h1,.has-by>p,.has-by>nav,.has-by>.cs-badge-row,.has-by>.art-byline,.has-by>.hub-hero-inner{max-width:calc(100% - 272px)!important}
+  .has-by .by-card{position:absolute;top:44px;right:24px;width:232px;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:stretch;gap:0;margin:0;padding:0;border:0;border-radius:0;background:none;box-shadow:none;max-width:none}
+  .has-by .by-photo{grid-column:1/-1;width:100%;height:auto;aspect-ratio:1/.9;clip-path:polygon(0 0,100% 0,100% 100%,54px 100%,0 calc(100% - 54px))}
+  .has-by .by-meta{display:flex;align-items:center;margin-top:10px;padding:0 0 0 12px;background:#fff;border:1px solid #EEF0F3;border-right:0;border-left:3px solid var(--tp-green)}
+  .has-by .by-meta>b,.has-by .by-meta>span{display:none}
+  .has-by .by-avail{margin:0;white-space:nowrap;font-size:12px;gap:6px}
+  .has-by .by-card .hire-btn{height:auto;margin-top:10px;padding:0 13px;border-radius:0}
+}
+
+/* 4. Home hero on phones: photo and availability side by side, not a full-screen portrait */
+@media(max-width:700px){
+  .home .pframe{display:grid;grid-template-columns:140px minmax(0,1fr);gap:14px;align-items:end;max-width:none}
+  .home .pframe-img{clip-path:polygon(0 0,100% 0,100% 100%,30px 100%,0 calc(100% - 30px))}
+  .home .pframe-avail{margin-top:0;flex-direction:column;align-items:flex-start;gap:10px}
+  .home .pframe-avail .hire-btn{width:100%}
+  .home .hero{padding-top:20px}
+}
+
+/* style.css ships .btn-secondary as white-on-translucent for dark pages: unreadable on light pages */
+.btn-secondary:not(.cta-band .btn-secondary){background:#fff;color:var(--tp-blue);border:1px solid var(--tp-blue);backdrop-filter:none}
+.btn-secondary:not(.cta-band .btn-secondary):hover{background:var(--tp-blue-tint);color:var(--tp-blue-hover);border-color:var(--tp-blue-hover)}
+
+/* Dark panels: the global heading and muted-text colours made their text unreadable. Restore light text. */
+.case-card-magnet h3,.case-card-magnet h2{color:#fff!important}
+.case-card-magnet p{color:#D5DEEC}
+.ap-panel,.ap-end{background:var(--tp-navy)}
+.ap-panel-head h2,.ap-end h2,.ap-end h3{color:#fff!important}
+.ap-panel-head span,.ap-legend{color:#AFBCD3}
+.ap-chart .t{fill:#AFBCD3}
+.ap-chart .n,.ap-chart .ne{stroke:#0B1B54}
+.ap-end p{color:#D5DEEC}
+.ap-panel .ap-peak,.ap-panel .ap-peak strong{color:#D5DEEC}
+.ap-panel .ap-peak strong{color:#fff}
+
+
+/* Header nav: keep links on one line now that Blog is in the menu */
+.pf-nav a,.nav a{white-space:nowrap}
+.pf-nav{gap:18px}
+.pf-btn{white-space:nowrap}
+@media(max-width:1180px){.pf-nav,.nav{gap:13px;font-size:13.5px}}
+@media(max-width:1100px){.pf-nav,.nav{gap:10px;font-size:13px}}
+
+/* ===== Home: navy bands for "How I think about SEO" and "Systems I built" (same navy as blog hero) ===== */
+.home #how-i-think,.home #built{background:#0B1B54;color:#DCE5FF;border-bottom:0}
+.home #how-i-think .eyebrow,.home #built .eyebrow{color:#9FB4F5}
+.home #how-i-think h2,.home #built h2,.home #how-i-think h3,.home #built h3,.home #how-i-think .kpi-t h3{color:#fff}
+.home #how-i-think .sub,.home #built .sub{color:#C3D0F5}
+.home #how-i-think .box,.home #built .card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.16);box-shadow:none}
+.home #how-i-think .box p,.home #built .card p{color:#DCE5FF}
+.home #how-i-think .box .ev,.home #built .card .cap{color:#A9B8E8;border-top-color:rgba(255,255,255,.16)}
+.home #how-i-think a,.home #built a{color:#9BE7C4}
+.home #how-i-think .box a.go,.home #built .b2 .links a{color:#9BE7C4;font-weight:600}
+.home #how-i-think a:hover,.home #built a:hover{color:#fff}
+.home #how-i-think a:focus-visible,.home #built a:focus-visible,.home #how-i-think .ax-chips a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+/* KPI table */
+.home #how-i-think table.tbl{border-top:2px solid #00CC83;color:#E6ECFF}
+.home #how-i-think .tbl th{color:#A9B8E8;background:none;border-bottom:1px solid rgba(255,255,255,.2)}
+.home #how-i-think .tbl td{color:#E6ECFF;border-top-color:rgba(255,255,255,.14)}
+.home #how-i-think .kpi-t .tbl td:first-child{color:#fff}
+.home #how-i-think .kpi-t .tbl td.mv b,.home #how-i-think .tbl .res b{color:#5EEAA8}
+.home #how-i-think .xnote{color:#A9B8E8}
+/* chip box */
+.home #how-i-think .ax-chipbox{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16)}
+.home #how-i-think .ax-chipbox p{color:#DCE5FF}
+.home #how-i-think .ax-chips a{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.28);color:#fff}
+.home #how-i-think .ax-chips a:hover{background:#fff;color:#0B1B54;border-color:#fff}
+/* Built cards */
+.home #built .card .shot{background:rgba(255,255,255,.06);border-bottom-color:rgba(255,255,255,.16)}
+.home #built .card .meta,.home #built .card .meta span,.home #built .card .meta span.t{color:#A9B8E8}
+.home #built .card .res{background:none;border-top:1px solid rgba(255,255,255,.16);color:#C3D0F5}
+.home #built .card .res b,.home #built .b2 .res b{color:#5EEAA8}
+.home #how-i-think .box .ev,.home #how-i-think .t3 .box .ev{background:rgba(255,255,255,.08);color:#C3D0F5;border:0;border-left:3px solid #00CC83;border-radius:0 6px 6px 0}

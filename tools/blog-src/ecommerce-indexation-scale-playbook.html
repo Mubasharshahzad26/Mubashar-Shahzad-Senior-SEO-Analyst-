@@ -1,0 +1,115 @@
+<div class="art-tldr">
+<b>Short answer</b>
+<p>Large WooCommerce catalogs lose indexation when thousands of thin, near-identical product pages are imported at once. The fix is a sequence, not a content push: repair speed and crawl waste first, gate every page on real SKU data, roll out in small throttled batches, and prove the result by comparing touched products with untouched ones. That order took Michigan Sports Outdoor from roughly 4,000 to 12.2K indexed URLs.</p>
+</div>
+
+<h2 id="root-cause">1. Why Large WooCommerce Catalogs Get De-Indexed</h2>
+<p>When a store imports 30,000+ SKUs from a supplier CSV or distributor feed, Googlebot discovers thousands of thin product pages within days. Each one has a title that repeats the supplier name, a two-line manufacturer blurb, and almost nothing that separates it from the same product on twenty other sites. Search Console's <em>"Crawled – currently not indexed"</em> and <em>"Discovered – currently not indexed"</em> buckets then start to grow.</p>
+<p>On <a href="../../case-studies/michigan-sports-outdoor/index.html">Michigan Sports Outdoor</a> (34,575 catalog products), a de-indexing wave left only about 4,000 pages in Google's index. On <a href="../../case-studies/smk-store/index.html">SMK Store</a> (about 35,000 products), mobile Largest Contentful Paint sat near 12 seconds, alongside thousands of low-stock and unoptimized pages.</p>
+<p>I want to be precise about what "thin" means here, because it is the most misused word in eCommerce SEO. A page is not thin because it is short. A good product page can be 150 words long if every sentence is a verified fact about that product. A page is thin when it adds nothing a shopper or a search engine cannot get from the supplier's own listing: no specs table, no real price or stock signal, no useful answer to the question that brought the visitor there.</p>
+<div class="art-callout">
+<strong>Key principle:</strong> never run programmatic or AI content generation on top of broken crawl hygiene. Fix out-of-stock indexing rules, sitemap bloat and Core Web Vitals <em>first</em>, or you waste crawl budget scaling pages Google already refuses to keep.
+</div>
+
+<h2 id="diagnose">2. Diagnose Before You Fix Anything</h2>
+<p>The first hour of any catalog audit goes into reading the Page indexing report, not writing copy. I export the URLs from each status, group them by template (product, category, tag, filter, search), by brand, and by stock state, and look for the pattern. A catalog problem almost always concentrates somewhere: one brand's feed, one category tree, one plugin that generates parameter URLs.</p>
+<div class="art-table-wrap">
+<table class="art-table">
+<thead><tr><th>Search Console status</th><th>What it usually means on a WooCommerce store</th><th>First action</th></tr></thead>
+<tbody>
+<tr><td><strong>Crawled – currently not indexed</strong></td><td>Google fetched the page and judged it not worth keeping: thin copy, duplicate of a supplier listing, or a very slow render</td><td>Sample 30–50 URLs, compare to indexed siblings, fix the template gap</td></tr>
+<tr><td><strong>Discovered – currently not indexed</strong></td><td>Google knows the URL but has not bothered to fetch it, often a crawl-budget or site-quality signal on large sites</td><td>Remove junk URLs from sitemaps, improve internal linking to priority pages</td></tr>
+<tr><td><strong>Duplicate without user-selected canonical</strong></td><td>Variants, parameter URLs or near-identical products competing with each other</td><td>Set explicit canonicals, collapse variants where the page content is the same</td></tr>
+<tr><td><strong>Soft 404</strong></td><td>Out-of-stock or empty pages that look like "nothing here" to Google</td><td>Apply an out-of-stock policy (section 4)</td></tr>
+<tr><td><strong>Page with redirect / Not found (404)</strong></td><td>Old product URLs left in the sitemap after catalog changes</td><td>Rebuild the sitemap from live, purchasable products only</td></tr>
+</tbody>
+</table>
+</div>
+<p>This table is the reason I distrust any plan that begins with "let's rewrite all product descriptions." Two of those five rows have nothing to do with copy.</p>
+
+<h2 id="order-of-operations">3. The Five-Step Order of Operations</h2>
+<div class="art-table-wrap">
+<table class="art-table">
+<thead><tr><th>Phase</th><th>Action</th><th>Measured outcome / control</th></tr></thead>
+<tbody>
+<tr><td><strong>1. Speed &amp; CWV</strong></td><td>Trim render-blocking JS/CSS, optimize product hero images to WebP, defer heavy plugins</td><td>SMK Store LCP improved from <strong>12s → 3.5s</strong></td></tr>
+<tr><td><strong>2. Crawl waste triage</strong></td><td>Clean XML sitemaps; block or skip pages missing image, price or purchasable stock</td><td>Zero empty-shell pages pushed to WooCommerce</td></tr>
+<tr><td><strong>3. Grounded copy gate</strong></td><td>Generate RankMath titles, metas, specs tables &amp; FAQ schema strictly from real SKU attributes</td><td>Quality score out of 100 required pre-publish</td></tr>
+<tr><td><strong>4. Brand-by-brand &amp; throttled rollout</strong></td><td>Dry-runs (2 items), live 5-item batches, then controlled daily publish queues</td><td>28,236 publish operations across 49,390 attempts logged</td></tr>
+<tr><td><strong>5. Cohort verification</strong></td><td>Track touched vs comparable untouched products over clean 28-day GSC windows</td><td>Isolates real organic click and CTR lift</td></tr>
+</tbody>
+</table>
+</div>
+<h3>Why speed comes first</h3>
+<p>A slow template multiplies every other problem. If each product page needs 12 seconds on a mid-range phone to show its main image, Google's rendering queue spends longer per URL, and shoppers leave before the add-to-cart button appears. On a 35,000-URL site, that is a crawl-efficiency issue as much as a user-experience one. The usual culprits are an oversized hero image, a slider or review widget loading above the fold, and plugins that enqueue scripts on every page whether or not they are used. Google's published thresholds for a "good" experience are LCP under 2.5 seconds, INP under 200 milliseconds and CLS under 0.1; I use them as targets, and I report the field data from Search Console and CrUX rather than a single lab score.</p>
+<h3>Why crawl waste comes second</h3>
+<p>Before any new page is published, I want the sitemap to describe the catalog honestly. That means products with a price, an image and a purchasable state, and nothing else. Tag archives, internal search results, cart and checkout URLs, and filter combinations that generate endless parameter pages should not be inviting Googlebot in. The goal is simple: every URL Google is asked to spend time on deserves it.</p>
+
+<h2 id="out-of-stock">4. A Clear Out-of-Stock Policy</h2>
+<p>Out-of-stock products are where many stores quietly create thousands of soft-404 signals. My rule set is deliberately boring:</p>
+<ul>
+<li><strong>Temporarily out of stock, returning soon:</strong> keep the page live and indexable, show the real availability in the Product schema, and offer a back-in-stock notification or links to close alternatives.</li>
+<li><strong>Permanently discontinued, with a close replacement:</strong> 301 redirect to the replacement product or the most relevant category.</li>
+<li><strong>Permanently discontinued, no replacement:</strong> return a 410 or 404 and remove it from the sitemap, rather than leaving an empty page that keeps asking to be crawled.</li>
+<li><strong>Variable products:</strong> make sure the canonical points to the parent page unless each variation has genuinely different content and search demand.</li>
+</ul>
+
+<h2 id="guardrails">5. Guardrails That Separate Real Merchandising from "Scaled Content"</h2>
+<p>Google's spam policies target scaled content abuse: producing many pages mainly to manipulate rankings rather than to help people. The policy is about intent and value, not the tool, so AI-assisted pages are not banned by definition. They are judged the same way as any other page, and a page that restates a supplier blurb in new words adds no more value than the original did.</p>
+<p>When I engineered <a href="../../seo-autopilot/index.html">SEO Autopilot</a>, and later expanded the workflow into <a href="../../nicheseo-pro/">NicheSEO PRO</a> as a focused Semrush alternative, I built explicit non-negotiable gates before a single WooCommerce payload goes live:</p>
+<ul>
+<li><strong>Zero-guess grounding:</strong> prompts read the SKU's verified price, stock, category and specs, never invented warranty or performance claims.</li>
+<li><strong>HTML structure built for buyers and AI Overviews:</strong> specs tables, quick-take verdict cards, verified image ALT text and schema markup. My <a href="../ai-search-geo-aeo-citations-guide/index.html">AI Search, AEO &amp; GEO guide</a> explains how clean semantic HTML earns citations.</li>
+<li><strong>Sitemaps over the restricted Indexing API:</strong> store URLs update through clean XML sitemaps and RSS Merchant feeds. Google limits its Indexing API to specific page types such as job postings and livestream events, so using it for products is a shortcut that does not hold up.</li>
+<li><strong>Weekly Search Console striking-distance triage:</strong> pages sitting at positions 10–15 get title and CTR upgrades first (aligned with my <a href="../../approach/#2027">5-year SEO outlook</a>), while technical CWV blockers are handed off using <a href="../technical-seo-audit-to-ceo-signoff/index.html">developer-ready technical audit specs</a>.</li>
+</ul>
+
+<h2 id="page-anatomy">6. What a Product Page Worth Indexing Contains</h2>
+<p>When I review a template, I read it as a buyer first and a crawler second. These are the elements I look for, in rough order of importance:</p>
+<ol>
+<li>A title that leads with the product and the attribute people actually search (brand, model, size), not the supplier's internal SKU code.</li>
+<li>A real price, a real stock state and a clear shipping or returns note, all matching the Product and Offer schema in the page source.</li>
+<li>A specs table built from structured attributes, so a shopper can compare in seconds and an AI system can lift a clean row.</li>
+<li>One or two sentences of grounded context: who the product suits, what it is compatible with, what it is not for.</li>
+<li>Descriptive image ALT text and at least one image that loads fast on mobile.</li>
+<li>FAQ items that come from real attributes or real customer questions, never filler.</li>
+<li>Internal links up to the category and across to genuine alternatives, so the page is not an orphan.</li>
+</ol>
+<p>Schema deserves one caution. Only mark up what is visible on the page, and only include ratings if real reviews exist. Review markup on a product with no genuine reviews is the fastest way to turn a useful template into a manual-action risk.</p>
+
+<h2 id="rollout">7. Roll Out in Small, Reversible Batches</h2>
+<p>The throttled rollout looks cautious on paper, and it is: two-item dry runs, then live batches of five, then a controlled daily queue by brand. The log across the work shows 28,236 publish operations over 49,390 attempts. The gap between those numbers is the point. Many attempts were stopped by the gates because an image, price or attribute was missing, which is exactly what the gates are for.</p>
+<p>Brand-by-brand rollout has a second benefit: it gives you natural cohorts. If one brand's products improve in Search Console while an untouched brand stays flat over the same weeks, you have evidence rather than a story. It also means a bad template can be caught on 200 products instead of 20,000, and rolled back.</p>
+
+<h2 id="honest-attribution">8. Honest Measurement Discipline</h2>
+<p>On <a href="../../seo-expert/usa/michigan/" title="SEO expert in Michigan">Michigan</a> Sports Outdoor, indexed pages recovered from roughly 4,000 to <strong>12.2K</strong> (by 21 Aug 2026), and US clicks rose from 224 to 322 (CTR 3.7% → 5.1%). On SMK Store, monthly net sales rose from $5,832 to $19,100 across all channels (Apr–Jun 2026). I explicitly note that WooCommerce net sales did not split out organic revenue and ran alongside CWV, schema and brand-cluster work, so I do not claim that SEO alone produced the full increase.</p>
+<p>The cohort method I use is simple enough to explain to a store owner:</p>
+<ol>
+<li>Pick a set of products that received the work (touched) and a comparable set that did not (untouched), matched on category, price band and starting traffic.</li>
+<li>Pull identical 28-day Search Console windows for both sets, with the same weekdays covered.</li>
+<li>Compare clicks, impressions and CTR for each cohort, and report the gap rather than the raw total.</li>
+<li>State the caveats: seasonality, concurrent site changes, small baselines.</li>
+</ol>
+<p>For any new eCommerce client in 2026 and beyond, set up GA4 organic revenue tracking and Search Console cohort splits on day one so SEO attribution holds up when someone asks the hard question.</p>
+
+<h2 id="mistakes">9. Mistakes I See Most Often on Big Catalogs</h2>
+<ul>
+<li><strong>Publishing first, auditing later.</strong> Fifty thousand new URLs on a weak site is a quality signal in the wrong direction.</li>
+<li><strong>Judging success by sitemap size or indexed count alone.</strong> Indexed pages that earn no impressions are inventory, not progress.</li>
+<li><strong>Letting a plugin decide canonicals.</strong> Defaults are fine on a 50-product store and risky at 35,000.</li>
+<li><strong>Copying the manufacturer description.</strong> If the same paragraph sits on twenty competitor sites, Google has no reason to pick yours.</li>
+<li><strong>Reporting blended sales as an SEO win.</strong> Promotions, ads and seasonality all move the same number.</li>
+</ul>
+
+<h2 id="checklist">10. Pre-Publish Checklist for a Catalog Rollout</h2>
+<ol>
+<li>Page indexing report exported and grouped by template, brand and stock state.</li>
+<li>Mobile LCP, INP and CLS checked on field data for the main product template.</li>
+<li>Sitemap rebuilt from purchasable products with image and price only.</li>
+<li>Out-of-stock and discontinued rules documented and tested on sample URLs.</li>
+<li>Copy generated only from verified SKU attributes, with a quality threshold set before publishing.</li>
+<li>Dry run on two products, a live batch of five, then a brand-level queue.</li>
+<li>Touched and untouched cohorts defined before the first live product goes out.</li>
+<li>GA4 organic revenue tracking and a 28-day Search Console baseline saved.</li>
+</ol>
+<p class="ctx-rel"><strong>Related SEO expert pages:</strong> <a href="../../seo-expert/usa/michigan/">SEO expert in Michigan</a> · <a href="../../seo-expert/usa/">SEO expert for USA businesses</a></p>

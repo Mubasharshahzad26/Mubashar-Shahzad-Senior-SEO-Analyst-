@@ -1,0 +1,18 @@
+/* Click-to-load YouTube player. No YouTube code loads until the visitor clicks play. */
+.box-video .yt-embed{margin:1.25rem 0 0;padding:0}
+.yt-frame{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
+/* The button fills the frame and is the only clickable layer; the image sits inside it, below the icon. */
+.yt-btn{position:absolute;inset:0;width:100%;height:100%;margin:0;padding:0;border:0;background:#000;cursor:pointer;display:block;z-index:1}
+.yt-thumb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none;z-index:0;transition:transform .3s ease,opacity .2s ease}
+.yt-btn:hover .yt-thumb,.yt-btn:focus-visible .yt-thumb{transform:scale(1.02);opacity:.92}
+.yt-play{position:absolute;left:50%;top:50%;width:76px;height:54px;margin:-27px 0 0 -38px;pointer-events:none;z-index:1;filter:drop-shadow(0 2px 8px rgba(0,0,0,.45))}
+.yt-btn:focus-visible{outline:3px solid #204ECF;outline-offset:-3px}
+.yt-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:2}
+.yt-meta{margin-top:1rem}
+.yt-title{margin:0 0 .35rem;font-size:1.05rem;line-height:1.35;font-weight:700;color:#0B1220}
+.yt-desc{margin:0;color:#374151;font-size:.98rem;line-height:1.6}
+.yt-links{margin:.6rem 0 0;font-size:.9rem;color:#6B7280}
+.yt-links a{color:#204ECF;text-decoration:underline;text-underline-offset:3px}
+@media (max-width:600px){.yt-play{width:64px;height:46px;margin:-23px 0 0 -32px}.yt-frame{border-radius:8px}}
+@media (prefers-reduced-motion:reduce){.yt-thumb{transition:none}}
+@media print{.box-video{display:none}}

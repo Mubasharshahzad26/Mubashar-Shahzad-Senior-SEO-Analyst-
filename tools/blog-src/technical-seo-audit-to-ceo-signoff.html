@@ -1,0 +1,102 @@
+<div class="art-tldr">
+<b>Short answer</b>
+<p>A technical SEO audit only changes rankings when engineers can act on it and leadership signs off on the order of work. That means developer-ready tickets (exact URLs, status codes, root cause, acceptance criteria), a three-tier priority roadmap the CEO can approve, and reports that name their source and flag small baselines honestly. This is the process I used moving client-side apps to server-side rendering and wiring SEO fields into Sanity CMS.</p>
+</div>
+
+<h2 id="dev-handoff">1. Write Engineering Specs, Not Vague Audit Warnings</h2>
+<p>Telling a developer "your site has 4xx errors and slow JavaScript" gets ignored in sprint planning. It reads as a complaint, not a task. In our <a href="../../work-samples/index.html">original AdsCarry &amp; GarageDoorProsMI audit workbooks</a>, every technical ticket contains four non-negotiables:</p>
+<ul>
+<li><strong>Exact affected URLs and status codes</strong> (for example broken internal links, soft-404 URLs or missing H1 paths).</li>
+<li><strong>Root-cause diagnosis:</strong> at AdsCarry, titles and metas were injected client-side, causing Google to display <em>"untitled"</em> SERP listings alongside a <strong>16.8s mobile LCP</strong>. Moving rendering to SSR and placing metadata in the initial HTML dropped mobile LCP to <strong>3.5s</strong> and lifted month-one impressions about 15%.</li>
+<li><strong>CMS schema readiness:</strong> at Time Technologies LLC, I partnered directly with Next.js engineers to wire canonical tags, title and meta fields, OG tags and schema across four sites inside <strong>Sanity CMS</strong> before launch.</li>
+<li><strong>Acceptance criteria:</strong> a plain sentence describing how anyone can confirm the fix, so the ticket can be closed without another meeting.</li>
+</ul>
+<p>Here is the ticket shape I reuse. The values are a generic example of the format, not a real client ticket:</p>
+<pre class="art-pre"><code>Title: Product pages return client-rendered title and meta
+Severity: High (affects 100% of product URLs)
+Affected URLs: /products/* (sample: /products/example-item)
+Observed: View-source shows an empty &lt;title&gt;; the title appears only after JS runs.
+Root cause: Metadata is set in a client-side effect after hydration.
+Requested change: Render title, meta description, canonical and OG tags on the server.
+Acceptance: curl -s URL | grep "&lt;title&gt;" returns the final title; Search Console
+URL Inspection shows the same title in the rendered HTML.
+Owner: Front-end | Needed by: Sprint 14</code></pre>
+<p>The "Observed" and "Acceptance" lines do most of the work. They turn an opinion into something a developer can reproduce and test.</p>
+
+<h2 id="crawl-setup">2. Set Up the Crawl So the Data Can Be Trusted</h2>
+<p>I run Screaming Frog on every audit, and I configure it before I read a single row. A default crawl on a JavaScript-heavy site can look healthy while hiding exactly the problem you need to find. My routine:</p>
+<ul>
+<li><strong>Crawl twice.</strong> Once with plain HTML only, once with JavaScript rendering on, then compare titles, H1s, canonicals and word counts. Large differences point to content that depends on client-side rendering.</li>
+<li><strong>Connect the Search Console and analytics APIs</strong> so every URL carries clicks, impressions and indexing data, and I can sort problems by traffic instead of by alphabet.</li>
+<li><strong>Add custom extraction</strong> for things the default report misses: schema types, product availability, publication dates, or a specific template marker.</li>
+<li><strong>Segment by template.</strong> Product, category, blog and location pages behave differently, and an average across all of them hides which one is broken.</li>
+<li><strong>Cross-check the sitemap.</strong> List mode against the XML sitemap shows pages that exist but are not linked, and URLs in the sitemap that redirect or return errors.</li>
+</ul>
+
+<h2 id="prioritise">3. Prioritise by Impact, Not by Warning Count</h2>
+<p>A crawler will happily produce 4,000 issues. A CEO cannot act on 4,000 issues. I sort every finding on three questions: how many URLs or how much revenue does it touch, how sure am I that it matters, and how hard is it to fix.</p>
+<div class="art-table-wrap">
+<table class="art-table">
+<thead><tr><th>Tier</th><th>What belongs here</th><th>Timing</th></tr></thead>
+<tbody>
+<tr><td><strong>Tier 1: blockers</strong></td><td>Anything stopping crawling, rendering or indexing of money pages: wrong canonicals, noindex on live pages, client-side metadata, broken sitemaps</td><td>Week 1</td></tr>
+<tr><td><strong>Tier 2: efficiency</strong></td><td>Core Web Vitals, internal linking, redirect chains, duplicate templates, schema gaps</td><td>Weeks 2–6</td></tr>
+<tr><td><strong>Tier 3: growth</strong></td><td>New landing pages, programmatic expansion, content refreshes, link acquisition</td><td>Quarter plan</td></tr>
+</tbody>
+</table>
+</div>
+<p>Tier 1 is the only tier I ask leadership to approve on day one. Everything else follows in sequence. A short list that gets approved beats a long list that gets admired.</p>
+
+<h2 id="csr-ssr">4. Why Client-Side Rendering Quietly Costs You Visibility</h2>
+<p>With client-side rendering, the server sends a near-empty HTML shell and the browser builds the page using JavaScript. Google can render JavaScript, but it does so in a second step that can lag behind crawling, and many other crawlers and AI bots do not execute it reliably. The symptoms I look for are untitled or generic SERP titles, content that appears in the browser but not in view-source, and slow LCP because the page cannot show anything until scripts finish.</p>
+<p>The fix is server-side rendering or static generation for any page that matters to search, with metadata in the initial HTML. To verify it, I do three things: view-source, a <code>curl</code> request, and Search Console's URL Inspection rendered HTML. If the title, H1 and main content show up in all three, the fix is real.</p>
+
+<h2 id="cms-fields">5. Put SEO Fields Into the CMS Before Launch</h2>
+<p>The cheapest SEO fix is the one built into the content model from the start. When we set up four sites in Sanity CMS at Time Technologies, the spec for each page type listed the fields editors would need:</p>
+<ul>
+<li>SEO title and meta description, with character guidance beside the input.</li>
+<li>Canonical URL, defaulting to the page's own URL but overridable.</li>
+<li>Open Graph title, description and image, with a sensible fallback to the page fields.</li>
+<li>Robots controls (index or noindex) that default to index.</li>
+<li>Structured data fields or templates for the relevant schema type.</li>
+<li>Slug rules, so URLs stay short, lowercase and stable.</li>
+</ul>
+<p>Doing this before launch meant no one had to retrofit titles across hundreds of pages later, which is where most migration problems begin.</p>
+
+<h2 id="launch-qa">6. A Pre-Launch QA Pass That Catches Most Regressions</h2>
+<p>Many technical SEO problems are not old issues. They are new ones created at launch. Before any redesign, migration or framework change goes live, I ask for a short QA pass on a staging site that can be crawled:</p>
+<ul>
+<li><strong>Indexability:</strong> no stray <code>noindex</code> or blocked paths copied over from staging, and a correct <code>robots.txt</code>.</li>
+<li><strong>Redirect map:</strong> every old URL that has value points to its closest new equivalent with a single 301, tested on a sample and then on the full list after launch.</li>
+<li><strong>Metadata parity:</strong> titles, metas, canonicals and H1s on key templates match or improve on the old version.</li>
+<li><strong>Structured data:</strong> valid, present on the right templates and matching visible content.</li>
+<li><strong>Performance:</strong> the main templates tested on a mid-range phone profile, not just on a fast office laptop.</li>
+<li><strong>Analytics and Search Console:</strong> tracking live, properties verified and the new sitemap submitted.</li>
+</ul>
+<p>After launch, I re-crawl within a day and compare against the staging crawl. A launch checklist is only useful if somebody actually runs it twice.</p>
+
+<h2 id="alignment">7. Merging Siloed Teams &amp; Getting Executive Sign-Off</h2>
+<p>When I took over as Team Lead at <a href="../../case-studies/remit-choice/index.html">Remit Choice</a>, on-page and off-page specialists operated as separate groups with conflicting targets. Merging all 8 team members (on-page, off-page, writers, devs) under one shared demand-keyword map cut wasted link outreach and focused content sprints on corridors that converted.</p>
+<p>At Time Technologies (team of 7), every audit went through a clear three-tier priority roadmap presented directly to the CEO for sign-off, separating Week 1 high-severity crawl blockers from longer-term programmatic California city expansion. We apply the same triage to <a href="../ecommerce-indexation-scale-playbook/index.html">35K-SKU WooCommerce stores</a> and <a href="../local-seo-multi-location-gbp-playbook/index.html">multi-location local campaigns</a>.</p>
+<p>The one-page roadmap I bring to a sign-off meeting has the same five parts every time: what we found, why it matters in business terms, what we want approved this week, who owns it, and how we will know it worked. Executives rarely argue with a plan that names an owner and a test.</p>
+
+<h2 id="reporting">8. Honest Reporting Rules Executives Respect</h2>
+<ul>
+<li><strong>Always name the source and date window:</strong> Search Console 28-day versus year-over-year windows, Semrush estimates versus GA4 or WooCommerce sales.</li>
+<li><strong>Flag small baselines as direction, not proof:</strong> calling a 12-to-24 click move "100% growth" destroys credibility with leadership (<a href="../../assets/samples/sample-weekly-reporting.pdf" rel="noopener" target="_blank">see a real weekly report sample PDF</a>).</li>
+<li><strong>Automate recurring visibility:</strong> clients receive Looker Studio dashboards or automated GoHighLevel weekly summaries so Friday reporting focuses on actions shipped and next week's blockers, the same philosophy behind <a href="../../nicheseo-pro/">NicheSEO PRO</a>.</li>
+</ul>
+<p>My weekly update has four lines: what shipped, what moved (with source and dates), what is blocked and who unblocks it, and what happens next week. If a week had no movement, the report says so. Trust compounds when the bad weeks are reported as straightforwardly as the good ones.</p>
+
+<h2 id="working-with-devs">9. Working With Developers So the Tickets Get Done</h2>
+<p>Good tickets are half the job. The other half is how SEO shows up in the team's rhythm. I attend sprint planning for the weeks where SEO work is scheduled, I write acceptance criteria in the same format engineers already use, and I make the business reason one sentence long. I also say plainly what is not worth doing. Engineers notice when an SEO lead protects their time, and they repay it by treating the next ticket seriously.</p>
+<p>When a fix ships, I close the loop in public: a short note in the team channel saying what changed, which URLs were verified and what we will watch next. Visible wins make the next request easier to approve.</p>
+
+<h2 id="mistakes">10. Audit Mistakes I Try Not to Repeat</h2>
+<ul>
+<li><strong>Sending the raw crawl export.</strong> The audit is the diagnosis and the order of work, not the spreadsheet.</li>
+<li><strong>Treating every error as equal.</strong> A broken link in a 2019 blog post is not the same as a noindex tag on a category page.</li>
+<li><strong>Skipping verification.</strong> Closing a ticket without re-crawling the fixed URLs leaves the door open for regressions.</li>
+<li><strong>Presenting SEO as a separate project.</strong> The work lands when it sits inside the engineering sprint, not beside it.</li>
+</ul>
+<p class="ctx-rel"><strong>Related SEO expert pages:</strong> <a href="../../seo-expert/pakistan/lahore/">SEO expert in Lahore</a> · <a href="../../seo-expert/usa/">SEO expert for USA businesses</a></p>
